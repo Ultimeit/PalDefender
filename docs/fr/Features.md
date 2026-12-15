@@ -9,7 +9,7 @@ Cette page résume les commutateurs de fonctionnalités destinés à l'utilisate
 - Les éléments non valides, Pal-stat, la recette de l'établi, le docteur Surgi, la réapparition d'urgence et d'autres contrôles d'action du serveur font toujours partie de la couche de validation centrale.
 - `BannedCampWorker` empêche l'attribution des ID de personnage configurés à une base.
 - Depuis la 1.10.0, chaque vérification anti-triche a son propre interrupteur dans `Config.json`, par exemple `flyDetectionEnabled` ou `inventoryProtectionEnabled`. Toutes les vérifications sont activées par défaut.
-- Les joueurs ne peuvent ni prendre ni détruire les objets des autres joueurs en ligne : acheter aux stands du marché aux puces au nom d'un autre joueur, modifier le stand d'une autre guilde, et déplacer ou déposer au sol les objets de l'inventaire d'un autre joueur sont bloqués et signalés.
+- Les joueurs ne peuvent ni prendre ni détruire les objets des autres joueurs en ligne, au marché aux puces ou dans leur inventaire. Ces tentatives sont bloquées et signalées.
 
 La fonctionnalité héritée contrôlée par les clés `antiDupe...` est compilée à partir de la version actuelle. Le nouveau détecteur de duplication du camp de base est séparé et contrôlé par `baseCampDupeDetectionEnabled`.
 

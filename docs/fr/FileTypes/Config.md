@@ -43,7 +43,7 @@
 | `logCraftings` | bool | `true` | Enregistre la création du joueur. |
 | `logTechUnlocks` | bool | `true` | La technologie des journaux se déverrouille. |
 | `logOpenOilrigBoxes` | bool | `true` | Enregistre les événements de la boîte de but de fin de plate-forme pétrolière. |
-| `logFleaMarket` | bool | `true` | Enregistre les offres, les changements de prix, les offres retirées et les achats aux stands d'objets et de Pals du marché aux puces. |
+| `logFleaMarket` | bool | `true` | Enregistre les offres, les changements de prix, les offres retirées et les achats au marché aux puces, pour les objets et les Pals. |
 | `logSummonDamage` | bool | `true` | Enregistre chaque coup reçu ou porté par un Pal invoqué dans `Logs/SummonDamage` : qui a frappé qui, où, avec quelle force et les PV restants. Enregistre aussi qui a tué ou capturé le Pal et le classement des dégâts. |
 | `logAllDamage` | bool | `false` | Enregistre de la même façon chaque coup reçu par un joueur, un Pal ou un PNJ dans `Logs/Damage`. Écrit beaucoup sur les serveurs très fréquentés. |
 | `OilrigGoalBoxLocktime` | entier | `300` | Pendant quelques secondes, la boîte d'objectif de fin de plate-forme pétrolière reste verrouillée. |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | bool | `true` | Bloque et signale le fait de prendre ou de déposer des objets dans les coffres et conteneurs d'autres guildes. |
 | `itemDupeDetectionEnabled` | bool | `true` | Bloque le déplacement, le dépôt au sol et l'achat de quantités négatives d'objets, qui servent à les dupliquer. |
 | `inventoryProtectionEnabled` | bool | `true` | Bloque et signale le déplacement, l'échange, le dépôt au sol, la vente, l'utilisation, le stockage ou la destruction des objets de l'inventaire d'autres joueurs en ligne. |
-| `fleaMarketDetectionEnabled` | bool | `true` | Bloque et signale les achats à un stand du marché aux puces au nom d'un autre joueur, les achats à un prix ou une quantité que le stand ne propose pas, et la modification des stands d'autres guildes. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Bloque et signale la triche au marché aux puces, comme acheter avec les objets d'un autre joueur ou modifier le marché aux puces d'une autre guilde. |
 
 Les clés `antiDupe...` sont toujours générées pour des raisons de compatibilité de configuration, mais la fonctionnalité AntiDupe héritée est désactivée dans la version actuelle. Ne comptez pas sur ces commandes jusqu'à ce que la fonctionnalité soit à nouveau activée.
 

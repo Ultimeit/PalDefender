@@ -43,7 +43,7 @@
 | `logCraftings` | wartość logiczna | `true` | Zapisuje wytwarzanie przedmiotów przez graczy. |
 | `logTechUnlocks` | wartość logiczna | `true` | Zapisuje odblokowanie technologii. |
 | `logOpenOilrigBoxes` | wartość logiczna | `true` | Zapisuje zdarzenia końcowej skrzyni z nagrodami na platformie wiertniczej. |
-| `logFleaMarket` | wartość logiczna | `true` | Zapisuje oferty, zmiany cen, wycofane oferty i zakupy na straganach z przedmiotami i Palami na pchlim targu. |
+| `logFleaMarket` | wartość logiczna | `true` | Zapisuje oferty, zmiany cen, wycofane oferty i zakupy na pchlim targu, dla przedmiotów i Pali. |
 | `logSummonDamage` | wartość logiczna | `true` | Zapisuje każde trafienie przywołanego Pala i przez przywołanego Pala w `Logs/SummonDamage`: kto kogo trafił, gdzie, jak mocno i ile HP zostało. Zapisuje też, kto zabił lub złapał Pala, oraz ranking obrażeń. |
 | `logAllDamage` | wartość logiczna | `false` | Zapisuje w ten sam sposób każde trafienie dowolnego gracza, Pala lub NPC w `Logs/Damage`. Na zatłoczonych serwerach zapisuje bardzo dużo. |
 | `OilrigGoalBoxLocktime` | liczba całkowita | `300` | Czas blokady końcowej skrzyni z nagrodami na platformie wiertniczej, w sekundach. |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza wyjmowanie przedmiotów ze skrzyń i pojemników innych gildii oraz wkładanie ich do nich. |
 | `itemDupeDetectionEnabled` | wartość logiczna | `true` | Blokuje przenoszenie, upuszczanie i kupowanie ujemnej liczby przedmiotów, które służy do ich duplikowania. |
 | `inventoryProtectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza przenoszenie, zamienianie, upuszczanie, sprzedawanie, zużywanie, przechowywanie lub wyrzucanie przedmiotów z ekwipunku innych graczy online. |
-| `fleaMarketDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza kupowanie na straganie pchlego targu w imieniu innego gracza, kupowanie za cenę lub w ilości, której stragan nie oferuje, oraz zmienianie straganów innych gildii. |
+| `fleaMarketDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza oszustwa na pchlim targu, takie jak kupowanie za przedmioty innego gracza albo zmienianie pchlego targu innej gildii. |
 
 Klucze `antiDupe...` nadal są generowane dla zgodności konfiguracji, ale starsza funkcja AntiDupe jest wyłączona w obecnym wydaniu. Nie polegaj na tych ustawieniach, dopóki funkcja nie zostanie ponownie włączona.
 

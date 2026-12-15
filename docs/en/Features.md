@@ -9,7 +9,7 @@ This page summarizes the user-facing feature switches in PalDefender 1.10.0. For
 - Invalid item, Pal-stat, workbench-recipe, Doctor Surgi, emergency-respawn, and other server-action checks remain part of the central validation layer.
 - `BannedCampWorker` blocks configured Character IDs from being assigned at a base.
 - Since 1.10.0, every cheat check has its own switch in `Config.json`, for example `flyDetectionEnabled` or `inventoryProtectionEnabled`. All checks are on by default.
-- Players cannot take or destroy the items of other online players: buying at flea market booths in another player's name, changing another guild's booth, and moving or dropping the items in another player's inventory are blocked and reported.
+- Players cannot take or destroy the items of other online players at the flea market or in their inventory. Such attempts are blocked and reported.
 
 The legacy feature controlled by the `antiDupe...` keys is compiled out of the current release build. The newer base-camp duplication detector is separate and controlled by `baseCampDupeDetectionEnabled`.
 

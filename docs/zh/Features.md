@@ -9,7 +9,7 @@
 - 无效物品、Pal 属性、工作台配方、Doctor Surgi、紧急重生以及其他服务器操作检查仍属于中央验证层。
 - `BannedCampWorker` 会阻止配置的 Character ID 被分配到基地。
 - 从 1.10.0 起，每项作弊检测在 `Config.json` 中都有自己的开关，例如 `flyDetectionEnabled` 或 `inventoryProtectionEnabled`。所有检测默认开启。
-- 玩家无法拿走或销毁其他在线玩家的物品：以其他玩家的名义在跳蚤市场摊位购买、修改其他公会的摊位，以及移动或丢弃其他玩家背包中的物品，都会被阻止并报告。
+- 玩家无法在跳蚤市场或背包中拿走或销毁其他在线玩家的物品。此类尝试会被阻止并报告。
 
 由 `antiDupe...` 键控制的旧功能在当前发布版本中已被编译禁用。新的基地复制检测是独立功能，由 `baseCampDupeDetectionEnabled` 控制。
 

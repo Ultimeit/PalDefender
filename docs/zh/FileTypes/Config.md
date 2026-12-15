@@ -43,7 +43,7 @@
 | `logCraftings` | bool | `true` | 记录玩家制作。 |
 | `logTechUnlocks` | bool | `true` | 记录科技解锁。 |
 | `logOpenOilrigBoxes` | bool | `true` | 记录 Oil Rig End Goal Box 事件。 |
-| `logFleaMarket` | bool | `true` | 记录跳蚤市场物品摊位和帕鲁摊位的上架、改价、下架和购买。 |
+| `logFleaMarket` | bool | `true` | 记录跳蚤市场（物品和帕鲁）的上架、改价、下架和购买。 |
 | `logSummonDamage` | bool | `true` | 将召唤帕鲁受到和造成的每次攻击记录到 `Logs/SummonDamage`：谁在哪里攻击了谁、伤害多少以及剩余 HP。还会记录谁击杀或捕获了帕鲁，以及伤害排行榜。 |
 | `logAllDamage` | bool | `false` | 以相同方式将任何玩家、帕鲁或 NPC 受到的每次攻击记录到 `Logs/Damage`。在繁忙的服务器上会写入大量内容。 |
 | `OilrigGoalBoxLocktime` | int | `300` | Oil Rig End Goal Box 保持锁定的秒数。 |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | bool | `true` | 阻止并报告从其他公会的箱子和容器中取出或放入物品。 |
 | `itemDupeDetectionEnabled` | bool | `true` | 阻止移动、丢弃和购买负数数量的物品，这些操作会复制物品。 |
 | `inventoryProtectionEnabled` | bool | `true` | 阻止并报告移动、交换、丢弃、出售、消耗、存放或销毁其他在线玩家背包中的物品。 |
-| `fleaMarketDetectionEnabled` | bool | `true` | 阻止并报告以其他玩家名义在跳蚤市场摊位购买、以摊位未提供的价格或数量购买，以及修改其他公会的摊位。 |
+| `fleaMarketDetectionEnabled` | bool | `true` | 阻止并报告跳蚤市场上的作弊，例如用其他玩家的物品购买，或修改其他公会的跳蚤市场。 |
 
 为保持配置兼容，仍会生成 `antiDupe...` 键，但旧 AntiDupe 功能在当前发布版本中已禁用。在该功能重新启用前，请勿依赖这些选项。
 

@@ -43,7 +43,7 @@
 | `logCraftings` | 불리언 | `true` | 플레이어의 제작 활동을 기록합니다. |
 | `logTechUnlocks` | 불리언 | `true` | 기술 해금을 기록합니다. |
 | `logOpenOilrigBoxes` | 불리언 | `true` | 오일 리그 최종 보상 상자 이벤트를 기록합니다. |
-| `logFleaMarket` | 불리언 | `true` | 벼룩시장의 아이템 노점과 팰 노점에서 일어난 등록, 가격 변경, 등록 취소, 구매를 기록합니다. |
+| `logFleaMarket` | 불리언 | `true` | 벼룩시장(아이템과 팰)에서 일어난 등록, 가격 변경, 등록 취소, 구매를 기록합니다. |
 | `logSummonDamage` | 불리언 | `true` | 소환된 팰이 받거나 준 모든 공격을 `Logs/SummonDamage`에 기록합니다. 누가 누구를, 어디서, 얼마나 세게 공격했는지와 남은 HP를 기록합니다. 팰을 처치하거나 포획한 사람과 대미지 순위도 기록합니다. |
 | `logAllDamage` | 불리언 | `false` | 모든 플레이어, 팰, NPC가 받은 공격을 같은 방식으로 `Logs/Damage`에 기록합니다. 사람이 많은 서버에서는 기록량이 많습니다. |
 | `OilrigGoalBoxLocktime` | 정수 | `300` | 오일 리그 최종 보상 상자의 잠금 유지 시간(초)입니다. |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | 불리언 | `true` | 다른 길드의 상자와 보관함에서 아이템을 꺼내거나 넣는 것을 차단하고 보고합니다. |
 | `itemDupeDetectionEnabled` | 불리언 | `true` | 아이템 복제에 쓰이는 음수 수량의 이동, 버리기, 구매를 차단합니다. |
 | `inventoryProtectionEnabled` | 불리언 | `true` | 온라인인 다른 플레이어의 인벤토리에 있는 아이템을 옮기기, 바꾸기, 버리기, 판매, 사용, 보관, 폐기하는 것을 차단하고 보고합니다. |
-| `fleaMarketDetectionEnabled` | 불리언 | `true` | 다른 플레이어 이름으로 벼룩시장 노점에서 구매하는 것, 노점이 제시하지 않은 가격이나 수량으로 구매하는 것, 다른 길드의 노점을 변경하는 것을 차단하고 보고합니다. |
+| `fleaMarketDetectionEnabled` | 불리언 | `true` | 다른 플레이어의 아이템으로 구매하거나 다른 길드의 벼룩시장을 변경하는 등 벼룩시장에서의 치트를 차단하고 보고합니다. |
 
 설정 호환성을 위해 `antiDupe...` 키는 계속 생성되지만, 기존 AntiDupe 기능은 현재 릴리스 빌드에서 비활성화되어 있습니다. 기능이 다시 활성화되기 전에는 이 설정에 의존하지 마세요.
 

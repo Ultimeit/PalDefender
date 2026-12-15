@@ -43,7 +43,7 @@
 | `logCraftings` | bool | `true` | Logs player crafting. |
 | `logTechUnlocks` | bool | `true` | Logs technology unlocks. |
 | `logOpenOilrigBoxes` | bool | `true` | Logs Oil Rig End Goal Box events. |
-| `logFleaMarket` | bool | `true` | Logs listings, price changes, removed listings and purchases at the flea market's item and Pal booths. |
+| `logFleaMarket` | bool | `true` | Logs listings, price changes, removed listings and purchases at the flea market, for items and Pals. |
 | `logSummonDamage` | bool | `true` | Logs every hit on and by a summoned Pal to `Logs/SummonDamage`: who hit whom, where, how hard and the HP left. Also logs who killed or caught the Pal and the damage leaderboard. |
 | `logAllDamage` | bool | `false` | Logs every hit on any player, Pal or NPC to `Logs/Damage`, in the same way. Writes a lot on busy servers. |
 | `OilrigGoalBoxLocktime` | int | `300` | Seconds the Oil Rig End Goal Box remains locked. |
@@ -164,7 +164,7 @@
 | `containerAccessDetectionEnabled` | bool | `true` | Blocks and reports taking items from or putting items into other guilds' chests and containers. |
 | `itemDupeDetectionEnabled` | bool | `true` | Blocks moving, dropping and buying negative amounts of items, which duplicates them. |
 | `inventoryProtectionEnabled` | bool | `true` | Blocks and reports moving, swapping, dropping, selling, using up, storing or throwing away the items in the inventory of other online players. |
-| `fleaMarketDetectionEnabled` | bool | `true` | Blocks and reports buying at a flea market booth in the name of another player, buying for a price or amount the booth does not offer, and changing other guilds' booths. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Blocks and reports cheats at the flea market, like buying with another player's items or changing another guild's flea market. |
 
 The `antiDupe...` keys are still generated for configuration compatibility, but the legacy AntiDupe feature is disabled in the current release build. Do not rely on these controls until the feature is enabled again.
 

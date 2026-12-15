@@ -43,7 +43,7 @@
 | `logCraftings` | bool | `true` |ログプレイヤーのクラフト。 |
 | `logTechUnlocks` | bool | `true` |ログテクノロジーのロックが解除されます。 |
 | `logOpenOilrigBoxes` | bool | `true` |石油掘削装置のエンドゴールボックスのイベントをログに記録します。 |
-| `logFleaMarket` | bool | `true` | フリーマーケットのアイテム露店とパル露店での出品、価格変更、出品の取り下げ、購入をログに記録します。 |
+| `logFleaMarket` | bool | `true` | フリーマーケット（アイテムとパル）での出品、価格変更、出品の取り下げ、購入をログに記録します。 |
 | `logSummonDamage` | bool | `true` | 召喚されたパルへの攻撃と召喚されたパルによる攻撃を、誰が誰に、どこで、どれだけのダメージを与え、HP がいくつ残ったかを含めて `Logs/SummonDamage` に記録します。パルを倒した人や捕まえた人、ダメージランキングも記録します。 |
 | `logAllDamage` | bool | `false` | すべてのプレイヤー、パル、NPC への攻撃を同じ形式で `Logs/Damage` に記録します。人の多いサーバーでは大量に書き込みます。 |
 | `OilrigGoalBoxLocktime` |整数 | `300` |石油掘削装置のエンドゴールボックスがロックされたままの秒数。 |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | bool | `true` | 他ギルドの宝箱やコンテナからのアイテムの取り出しと格納をブロックして報告します。 |
 | `itemDupeDetectionEnabled` | bool | `true` | アイテムの複製に使われる、負の数量でのアイテムの移動、ドロップ、購入をブロックします。 |
 | `inventoryProtectionEnabled` | bool | `true` | オンライン中の他プレイヤーのインベントリにあるアイテムの移動、入れ替え、ドロップ、売却、消費、格納、破棄をブロックして報告します。 |
-| `fleaMarketDetectionEnabled` | bool | `true` | 他プレイヤー名義でのフリーマーケット露店での購入、露店が提示していない価格や数量での購入、他ギルドの露店の変更をブロックして報告します。 |
+| `fleaMarketDetectionEnabled` | bool | `true` | 他プレイヤーのアイテムでの購入や、他ギルドのフリーマーケットの変更など、フリーマーケットでのチートをブロックして報告します。 |
 
 `antiDupe...` キーは構成の互換性のために引き続き生成されますが、従来の AntiDupe 機能は現在のリリース ビルドでは無効になっています。機能が再び有効になるまで、これらのコントロールに依存しないでください。
 

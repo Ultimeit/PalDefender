@@ -9,7 +9,7 @@ Ta strona podsumowuje funkcje konfigurowane przez użytkownika w PalDefender 1.1
 - Kontrole nieprawidłowych przedmiotów, statystyk Palów, receptur stanowisk rzemieślniczych, nadużyć związanych z Doctor Surgi, awaryjnego odradzania i innych akcji serwera pozostają częścią wspólnej warstwy weryfikacji.
 - `BannedCampWorker` uniemożliwia przypisywanie do bazy postaci o wskazanych identyfikatorach Character ID.
 - Od wersji 1.10.0 każde sprawdzanie oszustw ma własny przełącznik w `Config.json`, na przykład `flyDetectionEnabled` lub `inventoryProtectionEnabled`. Wszystkie są domyślnie włączone.
-- Gracze nie mogą zabierać ani niszczyć przedmiotów innych graczy online: kupowanie na straganach pchlego targu w imieniu innego gracza, zmienianie straganu innej gildii oraz przenoszenie lub upuszczanie przedmiotów z ekwipunku innego gracza są blokowane i zgłaszane.
+- Gracze nie mogą zabierać ani niszczyć przedmiotów innych graczy online, ani na pchlim targu, ani w ich ekwipunku. Takie próby są blokowane i zgłaszane.
 
 Starsza funkcja sterowana kluczami `antiDupe...` nie jest kompilowana do obecnego wydania. Nowszy mechanizm wykrywania duplikowania baz działa oddzielnie i jest sterowany przez `baseCampDupeDetectionEnabled`.
 

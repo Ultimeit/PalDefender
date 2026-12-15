@@ -43,7 +43,7 @@
 | `logCraftings` | bool | `true` | Registra a criação do jogador. |
 | `logTechUnlocks` | bool | `true` | A tecnologia de registros é desbloqueada. |
 | `logOpenOilrigBoxes` | bool | `true` | Registra eventos da caixa de meta final da plataforma petrolífera. |
-| `logFleaMarket` | bool | `true` | Registra anúncios, mudanças de preço, anúncios removidos e compras nas barracas de itens e de Pals do mercado de pulgas. |
+| `logFleaMarket` | bool | `true` | Registra anúncios, mudanças de preço, anúncios removidos e compras no mercado de pulgas, de itens e de Pals. |
 | `logSummonDamage` | bool | `true` | Registra cada golpe recebido ou causado por um Pal invocado em `Logs/SummonDamage`: quem acertou quem, onde, com que força e o HP restante. Também registra quem matou ou capturou o Pal e o ranking de dano. |
 | `logAllDamage` | bool | `false` | Registra da mesma forma cada golpe em qualquer jogador, Pal ou NPC em `Logs/Damage`. Escreve muito em servidores movimentados. |
 | `OilrigGoalBoxLocktime` | interno | `300` | Segundos, a caixa de meta final da plataforma petrolífera permanece bloqueada. |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | bool | `true` | Bloqueia e denuncia tirar itens de baús e contêineres de outras guildas ou colocar itens neles. |
 | `itemDupeDetectionEnabled` | bool | `true` | Bloqueia mover, soltar e comprar quantidades negativas de itens, o que os duplica. |
 | `inventoryProtectionEnabled` | bool | `true` | Bloqueia e denuncia mover, trocar, soltar, vender, consumir, guardar ou descartar os itens do inventário de outros jogadores online. |
-| `fleaMarketDetectionEnabled` | bool | `true` | Bloqueia e denuncia compras em uma barraca do mercado de pulgas em nome de outro jogador, compras por um preço ou quantidade que a barraca não oferece e alterações nas barracas de outras guildas. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Bloqueia e denuncia trapaças no mercado de pulgas, como comprar com os itens de outro jogador ou alterar o mercado de pulgas de outra guilda. |
 
 As chaves `antiDupe...` ainda são geradas para compatibilidade de configuração, mas o recurso AntiDupe herdado está desabilitado na versão atual. Não confie nesses controles até que o recurso seja ativado novamente.
 

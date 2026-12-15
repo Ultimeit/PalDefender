@@ -9,7 +9,7 @@ Esta página resume as opções de recursos voltadas ao usuário em PalDefender 
 - Item inválido, Pal-stat, receita de bancada, Doutor Surgi, respawn de emergência e outras verificações de ação do servidor permanecem como parte da camada de validação central.
 - `BannedCampWorker` impede que IDs de caracteres configurados sejam atribuídos a uma base.
 - Desde a 1.10.0, cada verificação anti-cheat tem sua própria opção no `Config.json`, por exemplo `flyDetectionEnabled` ou `inventoryProtectionEnabled`. Todas vêm ativadas por padrão.
-- Jogadores não conseguem pegar nem destruir os itens de outros jogadores online: comprar nas barracas do mercado de pulgas em nome de outro jogador, alterar a barraca de outra guilda e mover ou soltar os itens do inventário de outro jogador são bloqueados e denunciados.
+- Jogadores não conseguem pegar nem destruir os itens de outros jogadores online, no mercado de pulgas ou no inventário deles. Essas tentativas são bloqueadas e denunciadas.
 
 O recurso legado controlado pelas chaves `antiDupe...` é compilado a partir da versão atual. O detector de duplicação do acampamento base mais recente é separado e controlado por `baseCampDupeDetectionEnabled`.
 

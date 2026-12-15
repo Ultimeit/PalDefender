@@ -43,7 +43,7 @@
 | `logCraftings` | bool | `true` | Protokolliert Herstellung durch Spieler. |
 | `logTechUnlocks` | bool | `true` | Protokolliert Technologie-Freischaltungen. |
 | `logOpenOilrigBoxes` | bool | `true` | Protokolliert Ereignisse der Oil Rig End Goal Box. |
-| `logFleaMarket` | bool | `true` | Protokolliert Angebote, Preisänderungen, entfernte Angebote und Käufe an Item- und Pal-Ständen auf dem Flohmarkt. |
+| `logFleaMarket` | bool | `true` | Protokolliert Angebote, Preisänderungen, entfernte Angebote und Käufe auf dem Flohmarkt, für Items und Pals. |
 | `logSummonDamage` | bool | `true` | Protokolliert jeden Treffer an und durch einen beschworenen Pal in `Logs/SummonDamage`: wer wen wo wie stark getroffen hat und die verbleibenden HP. Protokolliert auch, wer den Pal getötet oder gefangen hat, und die Schadensrangliste. |
 | `logAllDamage` | bool | `false` | Protokolliert jeden Treffer an jedem Spieler, Pal oder NPC auf dieselbe Weise in `Logs/Damage`. Schreibt auf vollen Servern sehr viel. |
 | `OilrigGoalBoxLocktime` | int | `300` | Sekunden, die die Oil Rig End Goal Box gesperrt bleibt. |
@@ -163,7 +163,7 @@
 | `containerAccessDetectionEnabled` | bool | `true` | Blockiert und meldet das Entnehmen von Items aus und das Ablegen in Truhen und Behältern anderer Gilden. |
 | `itemDupeDetectionEnabled` | bool | `true` | Blockiert das Verschieben, Fallenlassen und Kaufen negativer Item-Mengen, mit dem Items vervielfältigt werden. |
 | `inventoryProtectionEnabled` | bool | `true` | Blockiert und meldet das Verschieben, Tauschen, Fallenlassen, Verkaufen, Verbrauchen, Einlagern oder Wegwerfen der Items im Inventar anderer Spieler, die online sind. |
-| `fleaMarketDetectionEnabled` | bool | `true` | Blockiert und meldet Käufe an einem Flohmarktstand im Namen eines anderen Spielers, Käufe zu einem Preis oder einer Menge, die der Stand nicht anbietet, und Änderungen an Ständen anderer Gilden. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Blockiert und meldet Cheats auf dem Flohmarkt, etwa Käufe mit den Items eines anderen Spielers oder Änderungen am Flohmarkt einer anderen Gilde. |
 
 Die `antiDupe...`-Schlüssel werden zur Konfigurationskompatibilität weiterhin erzeugt, die alte AntiDupe-Funktion ist im aktuellen Release-Build jedoch deaktiviert. Verlasse dich nicht auf diese Optionen, bis die Funktion wieder aktiviert wird.
 
