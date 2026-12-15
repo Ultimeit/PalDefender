@@ -1,6 +1,6 @@
 # 功能与当前状态
 
-本页概述 PalDefender 1.9.1 中面向用户的功能开关。准确的默认值请参阅 [`Config.json`](./FileTypes/Config.md)。
+本页概述 PalDefender 1.10.0 中面向用户的功能开关。准确的默认值请参阅 [`Config.json`](./FileTypes/Config.md)。
 
 ## 当前启用的防护
 
@@ -8,6 +8,8 @@
 - Anti-Vacuum 会阻止对普通物品、Pal 蛋、遗物和笔记的可疑远距离拾取。启用 `allowAdminCheats` 时，管理员可以绕过受支持的检查。
 - 无效物品、Pal 属性、工作台配方、Doctor Surgi、紧急重生以及其他服务器操作检查仍属于中央验证层。
 - `BannedCampWorker` 会阻止配置的 Character ID 被分配到基地。
+- 从 1.10.0 起，每项作弊检测在 `Config.json` 中都有自己的开关，例如 `flyDetectionEnabled` 或 `inventoryProtectionEnabled`。所有检测默认开启。
+- 玩家无法拿走或销毁其他在线玩家的物品：以其他玩家的名义在跳蚤市场摊位购买、修改其他公会的摊位，以及移动或丢弃其他玩家背包中的物品，都会被阻止并报告。
 
 由 `antiDupe...` 键控制的旧功能在当前发布版本中已被编译禁用。新的基地复制检测是独立功能，由 `baseCampDupeDetectionEnabled` 控制。
 
@@ -17,6 +19,7 @@
 - `/setting` 可以查看或临时修改受支持的 Palworld 实时设置。
 - `/findbases` 提供用于检查空置或不活跃基地的交互式队列。
 - PalSummon 支持遭遇名称、AI/伤害统计控制、属性倍率、条件捕获、排名结果和可配置奖励。请参阅 [`PalSummon.json`](./FileTypes/PalSummon.md)。
+- `logFleaMarket` 记录跳蚤市场的上架和购买。`logSummonDamage` 将召唤帕鲁受到和造成的每次攻击记录到 `Logs/SummonDamage`，`logAllDamage`（默认关闭）将每次攻击记录到 `Logs/Damage`。
 - Discord 目标在 `PalWebhooks` 中配置，涵盖聊天、命令、死亡、加入/离开、召唤、Oil Rig 事件和反作弊检测。
 
 ## Heartbeat

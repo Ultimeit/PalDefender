@@ -1,6 +1,6 @@
 # 기능 및 현재 상태
 
-이 페이지는 PalDefender 1.9.1에서 사용자가 설정할 수 있는 기능을 정리합니다. 정확한 기본값은 [`Config.json`](./FileTypes/Config.md)을 참고하세요.
+이 페이지는 PalDefender 1.10.0에서 사용자가 설정할 수 있는 기능을 정리합니다. 정확한 기본값은 [`Config.json`](./FileTypes/Config.md)을 참고하세요.
 
 ## 보호 기능
 
@@ -8,6 +8,8 @@
 - Anti-Vacuum은 일반 아이템, 팰 알, 유물, 수기를 비정상적으로 먼 거리에서 획득하려는 시도를 차단합니다. `allowAdminCheats`를 켜면 관리자는 이 기능이 지원하는 검사를 우회할 수 있습니다.
 - 잘못된 아이템, 팰 능력치, 작업대 제작법, 닥터 서지, 긴급 재생성 및 기타 서버 행동에 대한 검사는 공통 검증 계층에서 계속 수행됩니다.
 - `BannedCampWorker`는 지정된 Character ID의 캐릭터를 거점에 배치하지 못하게 합니다.
+- 1.10.0부터 모든 치트 검사에 `Config.json`의 개별 스위치가 있습니다(예: `flyDetectionEnabled`, `inventoryProtectionEnabled`). 모든 검사는 기본적으로 켜져 있습니다.
+- 플레이어는 온라인인 다른 플레이어의 아이템을 빼앗거나 파괴할 수 없습니다. 다른 플레이어의 이름으로 벼룩시장 노점에서 구매하기, 다른 길드의 노점 바꾸기, 다른 플레이어 인벤토리의 아이템을 옮기거나 버리기는 차단되고 보고됩니다.
 
 `antiDupe...` 키로 제어하던 기존 기능은 현재 릴리스 빌드에 포함되지 않습니다. 새로운 거점 복제 감지 기능은 별개이며, `baseCampDupeDetectionEnabled`로 제어합니다.
 
@@ -17,6 +19,7 @@
 - `/setting`으로 지원되는 Palworld 설정의 현재 값을 확인하거나 일시적으로 변경할 수 있습니다.
 - `/findbases`는 비어 있거나 비활성 상태인 거점을 차례로 방문하여 확인하는 기능을 제공합니다.
 - PalSummon은 전투 이벤트 이름, AI 및 피해량 집계 제어, 능력치 배율, 조건부 포획, 순위 결과, 보상 설정을 지원합니다. [`PalSummon.json`](./FileTypes/PalSummon.md)을 참고하세요.
+- `logFleaMarket`은 벼룩시장의 등록과 구매를 기록합니다. `logSummonDamage`는 소환된 팰이 받거나 준 모든 타격을 `Logs/SummonDamage`에 기록하고, `logAllDamage`(기본값 꺼짐)는 모든 타격을 `Logs/Damage`에 기록합니다.
 - Discord 전송 대상은 `PalWebhooks`에서 설정합니다. 채팅, 명령어, 사망, 접속 및 퇴장, 소환, 오일 리그 이벤트, 부정행위 감지 알림을 전송할 수 있습니다.
 
 ## 하트비트

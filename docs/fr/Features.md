@@ -1,6 +1,6 @@
 # Caractéristiques et état actuel
 
-Cette page résume les commutateurs de fonctionnalités destinés à l'utilisateur dans PalDefender 1.9.1. Pour connaître les valeurs par défaut exactes, voir [`Config.json`](./FileTypes/Config.md).
+Cette page résume les commutateurs de fonctionnalités destinés à l'utilisateur dans PalDefender 1.10.0. Pour connaître les valeurs par défaut exactes, voir [`Config.json`](./FileTypes/Config.md).
 
 ## Protection active
 
@@ -8,6 +8,8 @@ Cette page résume les commutateurs de fonctionnalités destinés à l'utilisate
 - Anti-Vacuum bloque les tentatives suspectes de récupération à distance d'objets ordinaires, d'œufs Pal, de reliques et de notes. Les administrateurs contournent les vérifications prises en charge lorsque `allowAdminCheats` est activé.
 - Les éléments non valides, Pal-stat, la recette de l'établi, le docteur Surgi, la réapparition d'urgence et d'autres contrôles d'action du serveur font toujours partie de la couche de validation centrale.
 - `BannedCampWorker` empêche l'attribution des ID de personnage configurés à une base.
+- Depuis la 1.10.0, chaque vérification anti-triche a son propre interrupteur dans `Config.json`, par exemple `flyDetectionEnabled` ou `inventoryProtectionEnabled`. Toutes les vérifications sont activées par défaut.
+- Les joueurs ne peuvent ni prendre ni détruire les objets des autres joueurs en ligne : acheter aux stands du marché aux puces au nom d'un autre joueur, modifier le stand d'une autre guilde, et déplacer ou déposer au sol les objets de l'inventaire d'un autre joueur sont bloqués et signalés.
 
 La fonctionnalité héritée contrôlée par les clés `antiDupe...` est compilée à partir de la version actuelle. Le nouveau détecteur de duplication du camp de base est séparé et contrôlé par `baseCampDupeDetectionEnabled`.
 
@@ -17,6 +19,7 @@ La fonctionnalité héritée contrôlée par les clés `antiDupe...` est compil�
 - `/setting` peut inspecter ou modifier temporairement les paramètres Palworld en direct pris en charge.
 - `/findbases` fournit une file d'attente de révision interactive pour les bases empty/inactive.
 - PalSummons prend en charge les noms de rencontre, les contrôles AI/damage-meter, les multiplicateurs de statistiques, la capture conditionnelle, les résultats de classement et les récompenses configurables. Voir [`PalSummon.json`](./FileTypes/PalSummon.md).
+- `logFleaMarket` enregistre les offres et les achats du marché aux puces. `logSummonDamage` enregistre chaque coup porté à ou par un Pal invoqué dans `Logs/SummonDamage`, et `logAllDamage` (désactivé par défaut) enregistre chaque coup dans `Logs/Damage`.
 - Les destinations Discord sont configurées sous `PalWebhooks` et couvrent le chat, les commandes, les décès, joins/leaves, les invocations, les événements de plate-forme pétrolière et les détections anti-triche.
 
 ## Battement de coeur

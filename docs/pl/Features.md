@@ -1,6 +1,6 @@
 # Funkcje i aktualny stan
 
-Ta strona podsumowuje funkcje konfigurowane przez użytkownika w PalDefender 1.9.1. Dokładne wartości domyślne znajdziesz w opisie [`Config.json`](./FileTypes/Config.md).
+Ta strona podsumowuje funkcje konfigurowane przez użytkownika w PalDefender 1.10.0. Dokładne wartości domyślne znajdziesz w opisie [`Config.json`](./FileTypes/Config.md).
 
 ## Aktywna ochrona
 
@@ -8,6 +8,8 @@ Ta strona podsumowuje funkcje konfigurowane przez użytkownika w PalDefender 1.9
 - Anti-Vacuum blokuje podejrzane próby zbierania z dużej odległości zwykłych przedmiotów, jaj Palów, reliktów i notatek. Gdy `allowAdminCheats` jest włączone, administratorzy omijają obsługiwane kontrole.
 - Kontrole nieprawidłowych przedmiotów, statystyk Palów, receptur stanowisk rzemieślniczych, nadużyć związanych z Doctor Surgi, awaryjnego odradzania i innych akcji serwera pozostają częścią wspólnej warstwy weryfikacji.
 - `BannedCampWorker` uniemożliwia przypisywanie do bazy postaci o wskazanych identyfikatorach Character ID.
+- Od wersji 1.10.0 każde sprawdzanie oszustw ma własny przełącznik w `Config.json`, na przykład `flyDetectionEnabled` lub `inventoryProtectionEnabled`. Wszystkie są domyślnie włączone.
+- Gracze nie mogą zabierać ani niszczyć przedmiotów innych graczy online: kupowanie na straganach pchlego targu w imieniu innego gracza, zmienianie straganu innej gildii oraz przenoszenie lub upuszczanie przedmiotów z ekwipunku innego gracza są blokowane i zgłaszane.
 
 Starsza funkcja sterowana kluczami `antiDupe...` nie jest kompilowana do obecnego wydania. Nowszy mechanizm wykrywania duplikowania baz działa oddzielnie i jest sterowany przez `baseCampDupeDetectionEnabled`.
 
@@ -17,6 +19,7 @@ Starsza funkcja sterowana kluczami `antiDupe...` nie jest kompilowana do obecneg
 - `/setting` pozwala odczytywać lub tymczasowo zmieniać obsługiwane ustawienia działającej gry Palworld.
 - `/findbases` tworzy interaktywną kolejkę do przeglądania pustych lub nieaktywnych baz.
 - PalSummon obsługuje nazwy walk, ustawienia AI i pomiaru obrażeń, mnożniki statystyk, warunkowe chwytanie, wyniki rankingu i konfigurowalne nagrody. Zobacz [`PalSummon.json`](./FileTypes/PalSummon.md).
+- `logFleaMarket` zapisuje oferty i zakupy na pchlim targu. `logSummonDamage` zapisuje każde trafienie zadane przywołanym Palom i przez nie w `Logs/SummonDamage`, a `logAllDamage` (domyślnie wyłączone) zapisuje każde trafienie w `Logs/Damage`.
 - Miejsca docelowe na Discordzie konfiguruje się w `PalWebhooks`. Obsługują czat, polecenia, zgony, dołączanie i opuszczanie serwera, przywołania, wydarzenia na platformach wiertniczych i wykryte oszustwa.
 
 ## Sygnał aktywności (heartbeat)

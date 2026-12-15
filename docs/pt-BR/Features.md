@@ -1,6 +1,6 @@
 # Recursos e status atual
 
-Esta página resume as opções de recursos voltadas ao usuário em PalDefender 1.9.1. Para padrões exatos, consulte [`Config.json`](./FileTypes/Config.md).
+Esta página resume as opções de recursos voltadas ao usuário em PalDefender 1.10.0. Para padrões exatos, consulte [`Config.json`](./FileTypes/Config.md).
 
 ## Proteção ativa
 
@@ -8,6 +8,8 @@ Esta página resume as opções de recursos voltadas ao usuário em PalDefender 
 - O Anti-Vacuum bloqueia tentativas suspeitas de coleta remota de itens comuns, ovos de Pal, relíquias e notas. Os administradores ignoram as verificações suportadas quando `allowAdminCheats` está ativado.
 - Item inválido, Pal-stat, receita de bancada, Doutor Surgi, respawn de emergência e outras verificações de ação do servidor permanecem como parte da camada de validação central.
 - `BannedCampWorker` impede que IDs de caracteres configurados sejam atribuídos a uma base.
+- Desde a 1.10.0, cada verificação anti-cheat tem sua própria opção no `Config.json`, por exemplo `flyDetectionEnabled` ou `inventoryProtectionEnabled`. Todas vêm ativadas por padrão.
+- Jogadores não conseguem pegar nem destruir os itens de outros jogadores online: comprar nas barracas do mercado de pulgas em nome de outro jogador, alterar a barraca de outra guilda e mover ou soltar os itens do inventário de outro jogador são bloqueados e denunciados.
 
 O recurso legado controlado pelas chaves `antiDupe...` é compilado a partir da versão atual. O detector de duplicação do acampamento base mais recente é separado e controlado por `baseCampDupeDetectionEnabled`.
 
@@ -17,6 +19,7 @@ O recurso legado controlado pelas chaves `antiDupe...` é compilado a partir da 
 - `/setting` pode inspecionar ou alterar temporariamente as configurações Palworld ativas suportadas.
 - `/findbases` fornece uma fila de revisão interativa para bases empty/inactive.
 - PalSummons oferece suporte a nomes de encontros, controles AI/damage-meter, multiplicadores de estatísticas, captura condicional, resultados de classificação e recompensas configuráveis. Consulte [`PalSummon.json`](./FileTypes/PalSummon.md).
+- `logFleaMarket` registra os anúncios e as compras do mercado de pulgas. `logSummonDamage` registra cada golpe em e de Pals invocados em `Logs/SummonDamage`, e `logAllDamage` (desativado por padrão) registra cada golpe em `Logs/Damage`.
 - Os destinos Discord são configurados em `PalWebhooks` e abrangem chat, comandos, mortes, joins/leaves, convocações, eventos de plataformas petrolíferas e detecções anti-cheat.
 
 ## Batimento cardíaco
