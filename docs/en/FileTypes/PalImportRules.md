@@ -16,7 +16,7 @@ Pal import rules control which `PalTemplate.json` files are allowed, blocked, or
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | Example of `Default.json` with banned Pals and limits, generated for reference. PalDefender does not read it; copy the values you want into `Default.json`. |
 
 !!! note "No Pals are banned by default"
-    Since v1.10.0, the generated `Default.json` bans no Pals. Older versions banned `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` and `PoseidonOrca`. If your `Default.json` still bans exactly these, PalDefender clears the list once. To ban them again, copy `BannedPalIDs` from `ExampleDefault.json`.
+    Since v1.10.0, the generated `Default.json` bans no Pals. Older versions banned `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` and `PoseidonOrca`. PalDefender does not change an existing `Default.json`; to allow these Pals there, remove them from `BannedPalIDs`. To ban them on a new server, copy `BannedPalIDs` from `ExampleDefault.json`.
 
 ## Keys
 

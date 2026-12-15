@@ -16,7 +16,7 @@ Reguły importu Palów określają, które pliki `PalTemplate.json` są dozwolon
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | Automatycznie generowany przykład pliku `Default.json` z zablokowanymi Palami i limitami. PalDefender go nie wczytuje; skopiuj potrzebne wartości do `Default.json`. |
 
 !!! note "Domyślnie żaden Pal nie jest zablokowany"
-    Od wersji v1.10.0 generowany plik `Default.json` nie blokuje żadnych Pali. Starsze wersje blokowały `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` i `PoseidonOrca`. Jeśli twój `Default.json` nadal blokuje dokładnie te Pale, PalDefender jednorazowo czyści listę. Aby znowu je zablokować, skopiuj `BannedPalIDs` z `ExampleDefault.json`.
+    Od wersji v1.10.0 generowany plik `Default.json` nie blokuje żadnych Pali. Starsze wersje blokowały `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` i `PoseidonOrca`. PalDefender nie zmienia istniejącego pliku `Default.json`; aby zezwolić tam na te Pale, usuń je z `BannedPalIDs`. Aby zablokować je na nowym serwerze, skopiuj `BannedPalIDs` z `ExampleDefault.json`.
 
 ## Klucze
 

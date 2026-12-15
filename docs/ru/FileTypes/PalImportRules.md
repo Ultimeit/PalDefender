@@ -16,7 +16,7 @@
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | Пример `Default.json` с запрещёнными палами и ограничениями, созданный для справки. PalDefender его не читает; скопируйте нужные значения в `Default.json`. |
 
 !!! note "По умолчанию палы не запрещены"
-    Начиная с v1.10.0 создаваемый `Default.json` не запрещает ни одного пала. Старые версии запрещали `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` и `PoseidonOrca`. Если ваш `Default.json` всё ещё запрещает ровно их, PalDefender один раз очищает список. Чтобы снова запретить их, скопируйте `BannedPalIDs` из `ExampleDefault.json`.
+    Начиная с v1.10.0 создаваемый `Default.json` не запрещает ни одного пала. Старые версии запрещали `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` и `PoseidonOrca`. PalDefender не изменяет существующий `Default.json`; чтобы разрешить там этих палов, удалите их из `BannedPalIDs`. Чтобы запретить их на новом сервере, скопируйте `BannedPalIDs` из `ExampleDefault.json`.
 
 ## Ключи
 

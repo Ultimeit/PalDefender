@@ -16,7 +16,7 @@
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | 금지된 팰과 제한값이 들어 있는 `Default.json` 예제로, 참고용으로 생성됩니다. PalDefender는 이 파일을 읽지 않으므로 원하는 값을 `Default.json`에 복사하세요. |
 
 !!! note "기본적으로 금지된 팰은 없습니다"
-    v1.10.0부터 생성되는 `Default.json`은 어떤 팰도 금지하지 않습니다. 이전 버전은 `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark`, `PoseidonOrca`를 금지했습니다. `Default.json`이 아직 정확히 이 팰들만 금지하고 있다면 PalDefender가 목록을 한 번 비웁니다. 다시 금지하려면 `ExampleDefault.json`의 `BannedPalIDs`를 복사하세요.
+    v1.10.0부터 생성되는 `Default.json`은 어떤 팰도 금지하지 않습니다. 이전 버전은 `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark`, `PoseidonOrca`를 금지했습니다. PalDefender는 기존 `Default.json`을 변경하지 않습니다. 그 파일에서 이 팰들을 허용하려면 `BannedPalIDs`에서 제거하세요. 새 서버에서 금지하려면 `ExampleDefault.json`의 `BannedPalIDs`를 복사하세요.
 
 ## 설정 키
 
