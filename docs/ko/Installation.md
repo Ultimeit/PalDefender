@@ -8,8 +8,8 @@ Palworld 서버 자체의 설치 방법은 여기서 다루지 않습니다. [�
 
 ## Windows
 
-1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub 릴리스</a>에서 <span class="file">PalDefender.zip</span>을 다운로드하세요.
-2. <span class="file">PalDefender.zip</span>의 압축을 풀고 내용(<span class="file">PalDefender.dll</span>과 <span class="file">d3d9.dll</span>)을 다음 PalServer 하위 디렉터리에 넣으세요.
+1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub 릴리스</a>에서 <span class="file">PalDefender_Windows.zip</span>을 다운로드하세요.
+2. <span class="file">PalDefender_Windows.zip</span>의 압축을 풀고 내용(<span class="file">PalDefender.dll</span>과 <span class="file">d3d9.dll</span>)을 다음 PalServer 하위 디렉터리에 넣으세요.
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. 디렉터리 구조는 다음과 같아야 합니다.
 ```yaml
@@ -62,8 +62,8 @@ Palworld_Server/
     - **x86-64**용 Linux 전용 서버. ARM64 서버 빌드는 지원하지 않습니다.
     - 하트비트와 Discord 웹훅을 위한 `libcurl4` (예: Debian 및 Ubuntu에서는 `sudo apt install libcurl4`). 없어도 서버와 PalDefender는 실행되지만, 이 두 기능은 꺼진 상태로 남습니다.
 
-1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub 릴리스</a>에서 <span class="file">PalDefender.so</span>를 다운로드하세요.
-2. <span class="file">PalDefender.so</span>를 다음 PalServer 하위 디렉터리에 넣으세요.
+1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub 릴리스</a>에서 <span class="file">PalDefender_Linux.zip</span>을 다운로드하세요.
+2. <span class="file">PalDefender_Linux.zip</span>의 압축을 풀고 <span class="file">PalDefender.so</span>를 다음 PalServer 하위 디렉터리에 넣으세요.
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. 디렉터리 구조는 다음과 같아야 합니다.
 ```yaml

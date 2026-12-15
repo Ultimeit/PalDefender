@@ -8,8 +8,8 @@ Palworld サーバー自体のインストールについては、ここでは�
 
 ## Windows
 
-1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub リリース</a> から <span class="file">PalDefender.zip</span> をダウンロードします。
-2. <span class="file">PalDefender.zip</span> の内容 (<span class="file">PalDefender.dll</span> と <span class="file">d3d9.dll</span>) を抽出し、PalServer サブディレクトリに配置します。
+1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub リリース</a> から <span class="file">PalDefender_Windows.zip</span> をダウンロードします。
+2. <span class="file">PalDefender_Windows.zip</span> の内容 (<span class="file">PalDefender.dll</span> と <span class="file">d3d9.dll</span>) を抽出し、PalServer サブディレクトリに配置します。
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. 構造は次のようになります。
 ```yaml
@@ -62,8 +62,8 @@ Palworld_Server/
     - **x86-64** 版の Linux 専用サーバー。ARM64 版のサーバーには対応していません。
     - ハートビートと Discord Webhook 用の `libcurl4` (Debian や Ubuntu では `sudo apt install libcurl4` など)。これがなくてもサーバーと PalDefender は動作しますが、この 2 つの機能は無効になります。
 
-1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub リリース</a> から <span class="file">PalDefender.so</span> をダウンロードします。
-2. <span class="file">PalDefender.so</span> を PalServer サブディレクトリに配置します。
+1. <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub リリース</a> から <span class="file">PalDefender_Linux.zip</span> をダウンロードします。
+2. <span class="file">PalDefender_Linux.zip</span> から <span class="file">PalDefender.so</span> を抽出し、PalServer サブディレクトリに配置します。
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. 構造は次のようになります。
 ```yaml

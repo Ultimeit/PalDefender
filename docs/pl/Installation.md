@@ -8,8 +8,8 @@ Ta strona nie opisuje instalacji samego serwera Palworld. Polecamy serwer w Qonz
 
 ## Windows
 
-1. Pobierz <span class="file">PalDefender.zip</span> ze strony <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">wydań na GitHubie</a>.
-2. Rozpakuj <span class="file">PalDefender.zip</span> i umieść jego zawartość (<span class="file">PalDefender.dll</span> i <span class="file">d3d9.dll</span>) w podkatalogu PalServer:
+1. Pobierz <span class="file">PalDefender_Windows.zip</span> ze strony <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">wydań na GitHubie</a>.
+2. Rozpakuj <span class="file">PalDefender_Windows.zip</span> i umieść jego zawartość (<span class="file">PalDefender.dll</span> i <span class="file">d3d9.dll</span>) w podkatalogu PalServer:
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. Struktura katalogów powinna wyglądać następująco:
 ```yaml
@@ -62,8 +62,8 @@ Palworld_Server/
     - Serwer dedykowany Linux w wersji **x86-64**. Wersja serwera na ARM64 nie jest obsługiwana.
     - `libcurl4` do heartbeatu i webhooków Discorda, np. `sudo apt install libcurl4` w Debianie i Ubuntu. Bez tej biblioteki serwer i PalDefender nadal działają, wyłączone pozostają tylko te dwie funkcje.
 
-1. Pobierz <span class="file">PalDefender.so</span> ze strony <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">wydań na GitHubie</a>.
-2. Umieść <span class="file">PalDefender.so</span> w podkatalogu PalServer:
+1. Pobierz <span class="file">PalDefender_Linux.zip</span> ze strony <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">wydań na GitHubie</a>.
+2. Rozpakuj <span class="file">PalDefender.so</span> z <span class="file">PalDefender_Linux.zip</span> i umieść ten plik w podkatalogu PalServer:
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. Struktura katalogów powinna wyglądać następująco:
 ```yaml

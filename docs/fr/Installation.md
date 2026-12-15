@@ -8,8 +8,8 @@ L'installation d'un serveur Palworld lui-même n'est pas abordée ici. Nous vous
 
 ## Windows
 
-1. Téléchargez <span class="file">PalDefender.zip</span> à partir des versions <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub</a>.
-2. Extrayez le contenu de <span class="file">PalDefender.zip</span> (<span class="file">PalDefender.dll</span> et <span class="file">d3d9.dll</span>) et placez-le dans votre sous-répertoire PalServer :
+1. Téléchargez <span class="file">PalDefender_Windows.zip</span> à partir des versions <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub</a>.
+2. Extrayez le contenu de <span class="file">PalDefender_Windows.zip</span> (<span class="file">PalDefender.dll</span> et <span class="file">d3d9.dll</span>) et placez-le dans votre sous-répertoire PalServer :
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. Votre structure devrait ressembler à ceci :
 ```yaml
@@ -62,8 +62,8 @@ Palworld_Server/
     - Le serveur dédié Linux **x86-64**. La version ARM64 du serveur n'est pas prise en charge.
     - `libcurl4` pour le heartbeat et les webhooks Discord, par exemple `sudo apt install libcurl4` sous Debian et Ubuntu. Sans lui, le serveur et PalDefender fonctionnent quand même ; seules ces deux fonctionnalités restent désactivées.
 
-1. Téléchargez <span class="file">PalDefender.so</span> à partir des versions <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub</a>.
-2. Placez <span class="file">PalDefender.so</span> dans votre sous-répertoire PalServer :
+1. Téléchargez <span class="file">PalDefender_Linux.zip</span> à partir des versions <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub</a>.
+2. Extrayez <span class="file">PalDefender.so</span> de <span class="file">PalDefender_Linux.zip</span> et placez-le dans votre sous-répertoire PalServer :
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. Votre structure devrait ressembler à ceci :
 ```yaml

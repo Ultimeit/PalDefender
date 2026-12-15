@@ -8,8 +8,8 @@ PalDefender 可在 Windows 专用服务器上运行，并且**自 v1.9.4 起也�
 
 ## Windows
 
-1. 从 <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> 下载 <span class="file">PalDefender.zip</span>。
-2. 解压 <span class="file">PalDefender.zip</span>，并将内容（<span class="file">PalDefender.dll</span> 和 <span class="file">d3d9.dll</span>）放入 PalServer 子目录：
+1. 从 <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> 下载 <span class="file">PalDefender_Windows.zip</span>。
+2. 解压 <span class="file">PalDefender_Windows.zip</span>，并将内容（<span class="file">PalDefender.dll</span> 和 <span class="file">d3d9.dll</span>）放入 PalServer 子目录：
 <span class="path">.../Pal/Binaries/Win64/</span>
 3. 目录结构应如下所示：
 ```yaml
@@ -62,8 +62,8 @@ Palworld_Server/
     - **x86-64** 版 Linux 专用服务器。不支持 ARM64 版服务器。
     - 心跳和 Discord Webhook 需要 `libcurl4`，例如在 Debian 和 Ubuntu 上运行 `sudo apt install libcurl4`。没有它，服务器和 PalDefender 依然可以运行，只是这两项功能不可用。
 
-1. 从 <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> 下载 <span class="file">PalDefender.so</span>。
-2. 将 <span class="file">PalDefender.so</span> 放入 PalServer 子目录：
+1. 从 <a href="https://github.com/Ultimeit/PalDefender/releases/latest/" target="_blank">GitHub/releases</a> 下载 <span class="file">PalDefender_Linux.zip</span>。
+2. 从 <span class="file">PalDefender_Linux.zip</span> 中解压出 <span class="file">PalDefender.so</span>，并将其放入 PalServer 子目录：
 <span class="path">.../Pal/Binaries/Linux/</span>
 3. 目录结构应如下所示：
 ```yaml
