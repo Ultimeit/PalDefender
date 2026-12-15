@@ -43,6 +43,9 @@
 | `logCraftings` | bool | `true` | Logs player crafting. |
 | `logTechUnlocks` | bool | `true` | Logs technology unlocks. |
 | `logOpenOilrigBoxes` | bool | `true` | Logs Oil Rig End Goal Box events. |
+| `logFleaMarket` | bool | `true` | Logs listings, price changes, removed listings and purchases at the flea market's item and Pal booths. |
+| `logSummonDamage` | bool | `true` | Logs every hit on and by a summoned Pal to `Logs/SummonDamage`: who hit whom, where, how hard and the HP left. Also logs who killed or caught the Pal and the damage leaderboard. |
+| `logAllDamage` | bool | `false` | Logs every hit on any player, Pal or NPC to `Logs/Damage`, in the same way. Writes a lot on busy servers. |
 | `OilrigGoalBoxLocktime` | int | `300` | Seconds the Oil Rig End Goal Box remains locked. |
 
 ## Discord webhooks
@@ -145,6 +148,23 @@
 | `damageCheatDetectionTolerancePercent` | float | `25.0` | How far reported native damage may exceed the largest value the game can build from `BasePower` and the attacker's attack stat (including attack buffs and the PvP formula), in percent. Attack buffs are not synchronized between client and server, so keep some room. Configs that still have the old default `5.0` are moved to `25.0` once. |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | float | `3.0` | Maximum permitted weapon `BasePower` as a multiplier of the highest static `AttackValue` among the held weapon and the weapons in the player's weapon loadout. The game multiplies weapon damage for melee combo hits and bow charge, so values close to `1.0` report legitimate players. Configs that still have the old default `1.5` are moved to `3.0` once. |
 | `ammoCheatDetectionEnabled` | bool | `true` | Enables ammunition/weapon-state cheat detection. |
+| `itemSpawnDetectionEnabled` | bool | `true` | Blocks and reports players who spawn items. |
+| `flyDetectionEnabled` | bool | `true` | Reports players who start flying without riding a flying Pal. |
+| `interactionDistanceDetectionEnabled` | bool | `true` | Blocks and reports picking up items, opening treasure chests and unlocking fast travel points from too far away. |
+| `lockedRecipeDetectionEnabled` | bool | `true` | Blocks and reports crafting recipes the player has not unlocked. |
+| `techPointDetectionEnabled` | bool | `true` | Blocks and reports unlocking technologies without enough technology points. |
+| `palSphereDetectionEnabled` | bool | `true` | Blocks and reports choosing a Pal sphere that is not in the inventory. |
+| `palStatsDetectionEnabled` | bool | `true` | Reports raising Pal stats above the maximum rank. `doActionUponIllegalPalStats` decides whether action is taken. |
+| `debugFunctionDetectionEnabled` | bool | `true` | Blocks and reports the game's debug and developer functions, like spawning Pals. |
+| `forgedDamageDetectionEnabled` | bool | `true` | Blocks and reports negative damage, damage in the name of another player and killing Pals without damaging them. |
+| `pvpDetectionEnabled` | bool | `true` | Blocks and reports damage to other players and their Pals while PvP is off, and extreme damage to their buildings. |
+| `liftDetectionEnabled` | bool | `true` | Blocks and reports lifting up players, wild Pals and other players' Pals. |
+| `dismantleDetectionEnabled` | bool | `true` | Blocks and reports dismantling other guilds' buildings. |
+| `renameDetectionEnabled` | bool | `true` | Blocks and reports renaming other players. |
+| `containerAccessDetectionEnabled` | bool | `true` | Blocks and reports taking items from or putting items into other guilds' chests and containers. |
+| `itemDupeDetectionEnabled` | bool | `true` | Blocks moving, dropping and buying negative amounts of items, which duplicates them. |
+| `inventoryProtectionEnabled` | bool | `true` | Blocks and reports moving, swapping, dropping, selling, using up, storing or throwing away the items in the inventory of other online players. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Blocks and reports buying at a flea market booth in the name of another player, buying for a price or amount the booth does not offer, and changing other guilds' booths. |
 
 The `antiDupe...` keys are still generated for configuration compatibility, but the legacy AntiDupe feature is disabled in the current release build. Do not rely on these controls until the feature is enabled again.
 

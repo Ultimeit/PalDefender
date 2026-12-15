@@ -13,6 +13,10 @@
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/Default.json` | 모든 팰 템플릿에 적용되는 공통 가져오기 규칙입니다. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/<PalID>.json` | 선택적으로 사용하는 팰별 예외 설정입니다. Paldeck에서 [`PalID`](https://paldeck.cc/pals)를 찾아 정확히 같은 ID를 파일 이름으로 사용하세요. 예: `Anubis.json`. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleOverride.json` | 참고용으로 생성되는 예제 파일입니다. 복사하여 이름을 변경해야 실제 팰 규칙으로 적용됩니다. |
+| `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | 금지된 팰과 제한값이 들어 있는 `Default.json` 예제로, 참고용으로 생성됩니다. PalDefender는 이 파일을 읽지 않으므로 원하는 값을 `Default.json`에 복사하세요. |
+
+!!! note "기본적으로 금지된 팰은 없습니다"
+    v1.10.0부터 생성되는 `Default.json`은 어떤 팰도 금지하지 않습니다. 이전 버전은 `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark`, `PoseidonOrca`를 금지했습니다. `Default.json`이 아직 정확히 이 팰들만 금지하고 있다면 PalDefender가 목록을 한 번 비웁니다. 다시 금지하려면 `ExampleDefault.json`의 `BannedPalIDs`를 복사하세요.
 
 ## 설정 키
 

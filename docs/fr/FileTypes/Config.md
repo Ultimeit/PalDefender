@@ -43,6 +43,9 @@
 | `logCraftings` | bool | `true` | Enregistre la création du joueur. |
 | `logTechUnlocks` | bool | `true` | La technologie des journaux se déverrouille. |
 | `logOpenOilrigBoxes` | bool | `true` | Enregistre les événements de la boîte de but de fin de plate-forme pétrolière. |
+| `logFleaMarket` | bool | `true` | Enregistre les offres, les changements de prix, les offres retirées et les achats aux stands d'objets et de Pals du marché aux puces. |
+| `logSummonDamage` | bool | `true` | Enregistre chaque coup reçu ou porté par un Pal invoqué dans `Logs/SummonDamage` : qui a frappé qui, où, avec quelle force et les PV restants. Enregistre aussi qui a tué ou capturé le Pal et le classement des dégâts. |
+| `logAllDamage` | bool | `false` | Enregistre de la même façon chaque coup reçu par un joueur, un Pal ou un PNJ dans `Logs/Damage`. Écrit beaucoup sur les serveurs très fréquentés. |
 | `OilrigGoalBoxLocktime` | entier | `300` | Pendant quelques secondes, la boîte d'objectif de fin de plate-forme pétrolière reste verrouillée. |
 
 ## Webhooks Discord
@@ -144,6 +147,23 @@
 | `damageCheatDetectionTolerancePercent` | float | `5.0` | Différence en pourcentage autorisée entre les dommages natifs signalés et la valeur `BasePower × AttackWithBuff` reconstruite. |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | float | `1.5` | Arme maximale autorisée `BasePower` en tant que multiplicateur du `AttackValue` statique de l'arme équipée. |
 | `ammoCheatDetectionEnabled` | bool | `true` | Active la détection des triches liées aux munitions et à l'état de l'arme. |
+| `itemSpawnDetectionEnabled` | bool | `true` | Bloque et signale les joueurs qui font apparaître des objets. |
+| `flyDetectionEnabled` | bool | `true` | Signale les joueurs qui volent sans chevaucher un Pal volant. |
+| `interactionDistanceDetectionEnabled` | bool | `true` | Bloque et signale le ramassage d'objets, l'ouverture de coffres au trésor et le déverrouillage de points de voyage rapide de trop loin. |
+| `lockedRecipeDetectionEnabled` | bool | `true` | Bloque et signale la fabrication de recettes que le joueur n'a pas débloquées. |
+| `techPointDetectionEnabled` | bool | `true` | Bloque et signale le déverrouillage de technologies sans assez de points de technologie. |
+| `palSphereDetectionEnabled` | bool | `true` | Bloque et signale le choix d'une Sphère Pal absente de l'inventaire. |
+| `palStatsDetectionEnabled` | bool | `true` | Signale l'augmentation des statistiques d'un Pal au-delà du rang maximal. `doActionUponIllegalPalStats` décide si une action est prise. |
+| `debugFunctionDetectionEnabled` | bool | `true` | Bloque et signale les fonctions de débogage et de développement du jeu, comme faire apparaître des Pals. |
+| `forgedDamageDetectionEnabled` | bool | `true` | Bloque et signale les dégâts négatifs, les dégâts au nom d'un autre joueur et le fait de tuer des Pals sans leur infliger de dégâts. |
+| `pvpDetectionEnabled` | bool | `true` | Bloque et signale les dégâts aux autres joueurs et à leurs Pals quand le PvP est désactivé, ainsi que les dégâts extrêmes à leurs bâtiments. |
+| `liftDetectionEnabled` | bool | `true` | Bloque et signale le fait de soulever des joueurs, des Pals sauvages et les Pals d'autres joueurs. |
+| `dismantleDetectionEnabled` | bool | `true` | Bloque et signale le démontage des bâtiments d'autres guildes. |
+| `renameDetectionEnabled` | bool | `true` | Bloque et signale le fait de renommer d'autres joueurs. |
+| `containerAccessDetectionEnabled` | bool | `true` | Bloque et signale le fait de prendre ou de déposer des objets dans les coffres et conteneurs d'autres guildes. |
+| `itemDupeDetectionEnabled` | bool | `true` | Bloque le déplacement, le dépôt au sol et l'achat de quantités négatives d'objets, qui servent à les dupliquer. |
+| `inventoryProtectionEnabled` | bool | `true` | Bloque et signale le déplacement, l'échange, le dépôt au sol, la vente, l'utilisation, le stockage ou la destruction des objets de l'inventaire d'autres joueurs en ligne. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Bloque et signale les achats à un stand du marché aux puces au nom d'un autre joueur, les achats à un prix ou une quantité que le stand ne propose pas, et la modification des stands d'autres guildes. |
 
 Les clés `antiDupe...` sont toujours générées pour des raisons de compatibilité de configuration, mais la fonctionnalité AntiDupe héritée est désactivée dans la version actuelle. Ne comptez pas sur ces commandes jusqu'à ce que la fonctionnalité soit à nouveau activée.
 

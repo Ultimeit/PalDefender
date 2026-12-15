@@ -13,6 +13,10 @@ Pal-Importregeln steuern, welche `PalTemplate.json`-Dateien beim Import über Be
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/Default.json` | Globale Importregeln für alle Pal-Templates. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/<PalID>.json` | Optionale Pal-spezifische Überschreibung. Suche die [`PalID`](https://paldeck.cc/pals) auf Paldeck und nutze genau diese ID als Dateinamen. Beispiel: `Anubis.json`. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleOverride.json` | Als Referenz generierte Beispieldatei. Sie ist erst eine echte Pal-Regel, wenn sie kopiert und umbenannt wurde. |
+| `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | Als Referenz generiertes Beispiel für `Default.json` mit gesperrten Pals und Grenzwerten. PalDefender liest diese Datei nicht; kopiere die gewünschten Werte in `Default.json`. |
+
+!!! note "Standardmäßig sind keine Pals gesperrt"
+    Seit v1.10.0 sperrt die generierte `Default.json` keine Pals. Ältere Versionen sperrten `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` und `PoseidonOrca`. Sperrt deine `Default.json` noch genau diese, leert PalDefender die Liste einmalig. Um sie wieder zu sperren, kopiere `BannedPalIDs` aus `ExampleDefault.json`.
 
 ## Schlüssel
 

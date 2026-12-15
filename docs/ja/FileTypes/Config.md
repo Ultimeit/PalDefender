@@ -43,6 +43,9 @@
 | `logCraftings` | bool | `true` |ログプレイヤーのクラフト。 |
 | `logTechUnlocks` | bool | `true` |ログテクノロジーのロックが解除されます。 |
 | `logOpenOilrigBoxes` | bool | `true` |石油掘削装置のエンドゴールボックスのイベントをログに記録します。 |
+| `logFleaMarket` | bool | `true` | フリーマーケットのアイテム露店とパル露店での出品、価格変更、出品の取り下げ、購入をログに記録します。 |
+| `logSummonDamage` | bool | `true` | 召喚されたパルへの攻撃と召喚されたパルによる攻撃を、誰が誰に、どこで、どれだけのダメージを与え、HP がいくつ残ったかを含めて `Logs/SummonDamage` に記録します。パルを倒した人や捕まえた人、ダメージランキングも記録します。 |
+| `logAllDamage` | bool | `false` | すべてのプレイヤー、パル、NPC への攻撃を同じ形式で `Logs/Damage` に記録します。人の多いサーバーでは大量に書き込みます。 |
 | `OilrigGoalBoxLocktime` |整数 | `300` |石油掘削装置のエンドゴールボックスがロックされたままの秒数。 |
 
 ## Discord Webhook
@@ -144,6 +147,23 @@
 | `damageCheatDetectionTolerancePercent` | float | `5.0` |報告された Native Damage と、再計算した `BasePower × AttackWithBuff` の値との間で許容する誤差率（%）。 |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | float | `1.5` |装備中の武器が持つ静的な `AttackValue` に対して許容する、武器 `BasePower` の最大倍率。 |
 | `ammoCheatDetectionEnabled` | bool | `true` |弾薬/武器状態のチート検出を有効にします。 |
+| `itemSpawnDetectionEnabled` | bool | `true` | アイテムを生成するプレイヤーをブロックして報告します。 |
+| `flyDetectionEnabled` | bool | `true` | 飛行パルに乗らずに飛び始めたプレイヤーを報告します。 |
+| `interactionDistanceDetectionEnabled` | bool | `true` | 遠すぎる位置からのアイテムの拾得、宝箱の開封、ファストトラベル地点の解放をブロックして報告します。 |
+| `lockedRecipeDetectionEnabled` | bool | `true` | プレイヤーが解放していないレシピのクラフトをブロックして報告します。 |
+| `techPointDetectionEnabled` | bool | `true` | 技術ポイントが足りないのに技術を解放する行為をブロックして報告します。 |
+| `palSphereDetectionEnabled` | bool | `true` | インベントリにないパルスフィアの選択をブロックして報告します。 |
+| `palStatsDetectionEnabled` | bool | `true` | パルのステータスを最大ランクを超えて上げる行為を報告します。処分を行うかどうかは `doActionUponIllegalPalStats` で決まります。 |
+| `debugFunctionDetectionEnabled` | bool | `true` | パルの生成など、ゲームのデバッグ機能や開発者機能をブロックして報告します。 |
+| `forgedDamageDetectionEnabled` | bool | `true` | 負のダメージ、他プレイヤー名義のダメージ、ダメージを与えずにパルを倒す行為をブロックして報告します。 |
+| `pvpDetectionEnabled` | bool | `true` | PvP がオフのときの他プレイヤーとそのパルへのダメージ、およびその建物への極端なダメージをブロックして報告します。 |
+| `liftDetectionEnabled` | bool | `true` | プレイヤー、野生のパル、他プレイヤーのパルを持ち上げる行為をブロックして報告します。 |
+| `dismantleDetectionEnabled` | bool | `true` | 他ギルドの建物の解体をブロックして報告します。 |
+| `renameDetectionEnabled` | bool | `true` | 他プレイヤーの名前の変更をブロックして報告します。 |
+| `containerAccessDetectionEnabled` | bool | `true` | 他ギルドの宝箱やコンテナからのアイテムの取り出しと格納をブロックして報告します。 |
+| `itemDupeDetectionEnabled` | bool | `true` | アイテムの複製に使われる、負の数量でのアイテムの移動、ドロップ、購入をブロックします。 |
+| `inventoryProtectionEnabled` | bool | `true` | オンライン中の他プレイヤーのインベントリにあるアイテムの移動、入れ替え、ドロップ、売却、消費、格納、破棄をブロックして報告します。 |
+| `fleaMarketDetectionEnabled` | bool | `true` | 他プレイヤー名義でのフリーマーケット露店での購入、露店が提示していない価格や数量での購入、他ギルドの露店の変更をブロックして報告します。 |
 
 `antiDupe...` キーは構成の互換性のために引き続き生成されますが、従来の AntiDupe 機能は現在のリリース ビルドでは無効になっています。機能が再び有効になるまで、これらのコントロールに依存しないでください。
 

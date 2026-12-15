@@ -13,6 +13,10 @@ Pal インポート ルールは、コマンドまたは API アクションに�
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/Default.json` |すべての Pal テンプレートのグローバル インポート ルール。 |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/<PalID>.json` |オプションの Pal ごとのオーバーライド。 Paldeck で [`PalID`](https://paldeck.cc/pals) を検索し、その正確な ID をファイル名として使用します。例: `Anubis.json`。 |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleOverride.json` |参考のために生成されたサンプル ファイル。コピーして名前を変更するまでは、実際の Pal ルールではありません。 |
+| `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | 禁止パルと上限値を含む `Default.json` の例として生成されるファイル。PalDefender はこのファイルを読み込みません。使いたい値を `Default.json` にコピーしてください。 |
+
+!!! note "デフォルトでは禁止されているパルはありません"
+    v1.10.0 以降、生成される `Default.json` はどのパルも禁止しません。以前のバージョンでは `SaintCentaur`、`BlackCentaur`、`IceHorse`、`IceHorse_Dark`、`JetDragon`、`NightLady`、`NightLady_Dark`、`PoseidonOrca` を禁止していました。`Default.json` がまだちょうどこれらを禁止している場合、PalDefender はリストを一度だけ空にします。再び禁止するには、`ExampleDefault.json` の `BannedPalIDs` をコピーしてください。
 
 ## キー
 

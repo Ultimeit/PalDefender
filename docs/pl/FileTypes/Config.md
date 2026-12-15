@@ -43,6 +43,9 @@
 | `logCraftings` | wartość logiczna | `true` | Zapisuje wytwarzanie przedmiotów przez graczy. |
 | `logTechUnlocks` | wartość logiczna | `true` | Zapisuje odblokowanie technologii. |
 | `logOpenOilrigBoxes` | wartość logiczna | `true` | Zapisuje zdarzenia końcowej skrzyni z nagrodami na platformie wiertniczej. |
+| `logFleaMarket` | wartość logiczna | `true` | Zapisuje oferty, zmiany cen, wycofane oferty i zakupy na straganach z przedmiotami i Palami na pchlim targu. |
+| `logSummonDamage` | wartość logiczna | `true` | Zapisuje każde trafienie przywołanego Pala i przez przywołanego Pala w `Logs/SummonDamage`: kto kogo trafił, gdzie, jak mocno i ile HP zostało. Zapisuje też, kto zabił lub złapał Pala, oraz ranking obrażeń. |
+| `logAllDamage` | wartość logiczna | `false` | Zapisuje w ten sam sposób każde trafienie dowolnego gracza, Pala lub NPC w `Logs/Damage`. Na zatłoczonych serwerach zapisuje bardzo dużo. |
 | `OilrigGoalBoxLocktime` | liczba całkowita | `300` | Czas blokady końcowej skrzyni z nagrodami na platformie wiertniczej, w sekundach. |
 
 ## Webhooki Discorda
@@ -144,6 +147,23 @@
 | `damageCheatDetectionTolerancePercent` | liczba zmiennoprzecinkowa | `5.0` | Dopuszczalna różnica procentowa między zgłoszonymi oryginalnymi obrażeniami a odtworzoną wartością `BasePower × AttackWithBuff`. |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | liczba zmiennoprzecinkowa | `1.5` | Maksymalne dozwolone `BasePower` broni jako mnożnik statycznej wartości `AttackValue` wyposażonej broni. |
 | `ammoCheatDetectionEnabled` | wartość logiczna | `true` | Włącza wykrywanie oszustw związanych z amunicją i stanem broni. |
+| `itemSpawnDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza graczy, którzy tworzą przedmioty. |
+| `flyDetectionEnabled` | wartość logiczna | `true` | Zgłasza graczy, którzy zaczynają latać, nie dosiadając latającego Pala. |
+| `interactionDistanceDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza podnoszenie przedmiotów, otwieranie skrzyń ze skarbami i odblokowywanie punktów szybkiej podróży ze zbyt dużej odległości. |
+| `lockedRecipeDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza wytwarzanie przepisów, których gracz nie odblokował. |
+| `techPointDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza odblokowywanie technologii bez wystarczającej liczby punktów technologii. |
+| `palSphereDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza wybór kuli na Pale, której nie ma w ekwipunku. |
+| `palStatsDetectionEnabled` | wartość logiczna | `true` | Zgłasza podnoszenie statystyk Pala powyżej maksymalnej rangi. O podjęciu działań decyduje `doActionUponIllegalPalStats`. |
+| `debugFunctionDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza funkcje debugowania i deweloperskie gry, na przykład tworzenie Pali. |
+| `forgedDamageDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza ujemne obrażenia, obrażenia zadawane w imieniu innego gracza i zabijanie Pali bez zadawania im obrażeń. |
+| `pvpDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza obrażenia zadawane innym graczom i ich Palom przy wyłączonym PvP oraz skrajne obrażenia ich budowli. |
+| `liftDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza podnoszenie graczy, dzikich Pali i Pali innych graczy. |
+| `dismantleDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza rozbieranie budowli innych gildii. |
+| `renameDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza zmienianie nazw innych graczy. |
+| `containerAccessDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza wyjmowanie przedmiotów ze skrzyń i pojemników innych gildii oraz wkładanie ich do nich. |
+| `itemDupeDetectionEnabled` | wartość logiczna | `true` | Blokuje przenoszenie, upuszczanie i kupowanie ujemnej liczby przedmiotów, które służy do ich duplikowania. |
+| `inventoryProtectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza przenoszenie, zamienianie, upuszczanie, sprzedawanie, zużywanie, przechowywanie lub wyrzucanie przedmiotów z ekwipunku innych graczy online. |
+| `fleaMarketDetectionEnabled` | wartość logiczna | `true` | Blokuje i zgłasza kupowanie na straganie pchlego targu w imieniu innego gracza, kupowanie za cenę lub w ilości, której stragan nie oferuje, oraz zmienianie straganów innych gildii. |
 
 Klucze `antiDupe...` nadal są generowane dla zgodności konfiguracji, ale starsza funkcja AntiDupe jest wyłączona w obecnym wydaniu. Nie polegaj na tych ustawieniach, dopóki funkcja nie zostanie ponownie włączona.
 

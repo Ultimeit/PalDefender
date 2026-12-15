@@ -43,6 +43,9 @@
 | `logCraftings` | bool | `true` | 记录玩家制作。 |
 | `logTechUnlocks` | bool | `true` | 记录科技解锁。 |
 | `logOpenOilrigBoxes` | bool | `true` | 记录 Oil Rig End Goal Box 事件。 |
+| `logFleaMarket` | bool | `true` | 记录跳蚤市场物品摊位和帕鲁摊位的上架、改价、下架和购买。 |
+| `logSummonDamage` | bool | `true` | 将召唤帕鲁受到和造成的每次攻击记录到 `Logs/SummonDamage`：谁在哪里攻击了谁、伤害多少以及剩余 HP。还会记录谁击杀或捕获了帕鲁，以及伤害排行榜。 |
+| `logAllDamage` | bool | `false` | 以相同方式将任何玩家、帕鲁或 NPC 受到的每次攻击记录到 `Logs/Damage`。在繁忙的服务器上会写入大量内容。 |
 | `OilrigGoalBoxLocktime` | int | `300` | Oil Rig End Goal Box 保持锁定的秒数。 |
 
 ## Discord Webhook
@@ -144,6 +147,23 @@
 | `damageCheatDetectionTolerancePercent` | float | `5.0` | 报告的原始伤害与重建的 `BasePower × AttackWithBuff` 数值之间允许的百分比偏差。 |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | float | `1.5` | 武器 `BasePower` 相对于已装备武器静态 `AttackValue` 所允许的最大倍数。 |
 | `ammoCheatDetectionEnabled` | bool | `true` | 启用弹药/武器状态作弊检测。 |
+| `itemSpawnDetectionEnabled` | bool | `true` | 阻止并报告生成物品的玩家。 |
+| `flyDetectionEnabled` | bool | `true` | 报告未骑乘飞行帕鲁就开始飞行的玩家。 |
+| `interactionDistanceDetectionEnabled` | bool | `true` | 阻止并报告在过远距离拾取物品、打开宝箱和解锁快速旅行点。 |
+| `lockedRecipeDetectionEnabled` | bool | `true` | 阻止并报告制作玩家尚未解锁的配方。 |
+| `techPointDetectionEnabled` | bool | `true` | 阻止并报告在科技点数不足时解锁科技。 |
+| `palSphereDetectionEnabled` | bool | `true` | 阻止并报告选择背包中没有的帕鲁球。 |
+| `palStatsDetectionEnabled` | bool | `true` | 报告将帕鲁属性提升到最高等级以上。是否采取处罚由 `doActionUponIllegalPalStats` 决定。 |
+| `debugFunctionDetectionEnabled` | bool | `true` | 阻止并报告游戏的调试和开发者功能，例如生成帕鲁。 |
+| `forgedDamageDetectionEnabled` | bool | `true` | 阻止并报告负数伤害、以其他玩家名义造成的伤害，以及不造成伤害就击杀帕鲁。 |
+| `pvpDetectionEnabled` | bool | `true` | 阻止并报告在 PvP 关闭时对其他玩家及其帕鲁造成的伤害，以及对其建筑造成的极端伤害。 |
+| `liftDetectionEnabled` | bool | `true` | 阻止并报告举起玩家、野生帕鲁和其他玩家的帕鲁。 |
+| `dismantleDetectionEnabled` | bool | `true` | 阻止并报告拆除其他公会的建筑。 |
+| `renameDetectionEnabled` | bool | `true` | 阻止并报告重命名其他玩家。 |
+| `containerAccessDetectionEnabled` | bool | `true` | 阻止并报告从其他公会的箱子和容器中取出或放入物品。 |
+| `itemDupeDetectionEnabled` | bool | `true` | 阻止移动、丢弃和购买负数数量的物品，这些操作会复制物品。 |
+| `inventoryProtectionEnabled` | bool | `true` | 阻止并报告移动、交换、丢弃、出售、消耗、存放或销毁其他在线玩家背包中的物品。 |
+| `fleaMarketDetectionEnabled` | bool | `true` | 阻止并报告以其他玩家名义在跳蚤市场摊位购买、以摊位未提供的价格或数量购买，以及修改其他公会的摊位。 |
 
 为保持配置兼容，仍会生成 `antiDupe...` 键，但旧 AntiDupe 功能在当前发布版本中已禁用。在该功能重新启用前，请勿依赖这些选项。
 

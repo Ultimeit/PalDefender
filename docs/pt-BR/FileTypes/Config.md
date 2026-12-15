@@ -43,6 +43,9 @@
 | `logCraftings` | bool | `true` | Registra a criação do jogador. |
 | `logTechUnlocks` | bool | `true` | A tecnologia de registros é desbloqueada. |
 | `logOpenOilrigBoxes` | bool | `true` | Registra eventos da caixa de meta final da plataforma petrolífera. |
+| `logFleaMarket` | bool | `true` | Registra anúncios, mudanças de preço, anúncios removidos e compras nas barracas de itens e de Pals do mercado de pulgas. |
+| `logSummonDamage` | bool | `true` | Registra cada golpe recebido ou causado por um Pal invocado em `Logs/SummonDamage`: quem acertou quem, onde, com que força e o HP restante. Também registra quem matou ou capturou o Pal e o ranking de dano. |
+| `logAllDamage` | bool | `false` | Registra da mesma forma cada golpe em qualquer jogador, Pal ou NPC em `Logs/Damage`. Escreve muito em servidores movimentados. |
 | `OilrigGoalBoxLocktime` | interno | `300` | Segundos, a caixa de meta final da plataforma petrolífera permanece bloqueada. |
 
 ## Discord webhooks
@@ -144,6 +147,23 @@
 | `damageCheatDetectionTolerancePercent` | float | `5.0` | Diferença percentual permitida entre o dano nativo relatado e o valor `BasePower × AttackWithBuff` reconstruído. |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | float | `1.5` | Arma máxima permitida `BasePower` como um multiplicador da estática `AttackValue` da arma equipada. |
 | `ammoCheatDetectionEnabled` | bool | `true` | Ativa a detecção de trapaças relacionadas à munição e ao estado da arma. |
+| `itemSpawnDetectionEnabled` | bool | `true` | Bloqueia e denuncia jogadores que criam itens. |
+| `flyDetectionEnabled` | bool | `true` | Denuncia jogadores que começam a voar sem montar um Pal voador. |
+| `interactionDistanceDetectionEnabled` | bool | `true` | Bloqueia e denuncia pegar itens, abrir baús de tesouro e desbloquear pontos de viagem rápida de longe demais. |
+| `lockedRecipeDetectionEnabled` | bool | `true` | Bloqueia e denuncia a fabricação de receitas que o jogador não desbloqueou. |
+| `techPointDetectionEnabled` | bool | `true` | Bloqueia e denuncia o desbloqueio de tecnologias sem pontos de tecnologia suficientes. |
+| `palSphereDetectionEnabled` | bool | `true` | Bloqueia e denuncia a escolha de uma Esfera Pal que não está no inventário. |
+| `palStatsDetectionEnabled` | bool | `true` | Denuncia o aumento dos atributos de um Pal acima do rank máximo. `doActionUponIllegalPalStats` decide se uma ação é tomada. |
+| `debugFunctionDetectionEnabled` | bool | `true` | Bloqueia e denuncia as funções de depuração e de desenvolvedor do jogo, como criar Pals. |
+| `forgedDamageDetectionEnabled` | bool | `true` | Bloqueia e denuncia dano negativo, dano em nome de outro jogador e matar Pals sem causar dano a eles. |
+| `pvpDetectionEnabled` | bool | `true` | Bloqueia e denuncia dano a outros jogadores e seus Pals com o PvP desligado, e dano extremo às construções deles. |
+| `liftDetectionEnabled` | bool | `true` | Bloqueia e denuncia levantar jogadores, Pals selvagens e Pals de outros jogadores. |
+| `dismantleDetectionEnabled` | bool | `true` | Bloqueia e denuncia o desmonte de construções de outras guildas. |
+| `renameDetectionEnabled` | bool | `true` | Bloqueia e denuncia renomear outros jogadores. |
+| `containerAccessDetectionEnabled` | bool | `true` | Bloqueia e denuncia tirar itens de baús e contêineres de outras guildas ou colocar itens neles. |
+| `itemDupeDetectionEnabled` | bool | `true` | Bloqueia mover, soltar e comprar quantidades negativas de itens, o que os duplica. |
+| `inventoryProtectionEnabled` | bool | `true` | Bloqueia e denuncia mover, trocar, soltar, vender, consumir, guardar ou descartar os itens do inventário de outros jogadores online. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Bloqueia e denuncia compras em uma barraca do mercado de pulgas em nome de outro jogador, compras por um preço ou quantidade que a barraca não oferece e alterações nas barracas de outras guildas. |
 
 As chaves `antiDupe...` ainda são geradas para compatibilidade de configuração, mas o recurso AntiDupe herdado está desabilitado na versão atual. Não confie nesses controles até que o recurso seja ativado novamente.
 

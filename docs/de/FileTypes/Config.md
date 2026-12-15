@@ -43,6 +43,9 @@
 | `logCraftings` | bool | `true` | Protokolliert Herstellung durch Spieler. |
 | `logTechUnlocks` | bool | `true` | Protokolliert Technologie-Freischaltungen. |
 | `logOpenOilrigBoxes` | bool | `true` | Protokolliert Ereignisse der Oil Rig End Goal Box. |
+| `logFleaMarket` | bool | `true` | Protokolliert Angebote, Preisänderungen, entfernte Angebote und Käufe an Item- und Pal-Ständen auf dem Flohmarkt. |
+| `logSummonDamage` | bool | `true` | Protokolliert jeden Treffer an und durch einen beschworenen Pal in `Logs/SummonDamage`: wer wen wo wie stark getroffen hat und die verbleibenden HP. Protokolliert auch, wer den Pal getötet oder gefangen hat, und die Schadensrangliste. |
+| `logAllDamage` | bool | `false` | Protokolliert jeden Treffer an jedem Spieler, Pal oder NPC auf dieselbe Weise in `Logs/Damage`. Schreibt auf vollen Servern sehr viel. |
 | `OilrigGoalBoxLocktime` | int | `300` | Sekunden, die die Oil Rig End Goal Box gesperrt bleibt. |
 
 ## Discord-Webhooks
@@ -144,6 +147,23 @@
 | `damageCheatDetectionTolerancePercent` | float | `5.0` | Zulässige prozentuale Abweichung zwischen gemeldetem Native Damage und dem rekonstruierten Wert `BasePower × AttackWithBuff`. |
 | `damageCheatDetectionWeaponBasePowerMultiplier` | float | `1.5` | Maximal zulässige Waffen-`BasePower` als Faktor des statischen `AttackValue` der ausgerüsteten Waffe. |
 | `ammoCheatDetectionEnabled` | bool | `true` | Aktiviert die Erkennung manipulierter Munitions-/Waffenzustände. |
+| `itemSpawnDetectionEnabled` | bool | `true` | Blockiert und meldet Spieler, die Items erzeugen. |
+| `flyDetectionEnabled` | bool | `true` | Meldet Spieler, die fliegen, ohne auf einem fliegenden Pal zu reiten. |
+| `interactionDistanceDetectionEnabled` | bool | `true` | Blockiert und meldet das Aufheben von Items, das Öffnen von Schatztruhen und das Freischalten von Schnellreisepunkten aus zu großer Entfernung. |
+| `lockedRecipeDetectionEnabled` | bool | `true` | Blockiert und meldet das Herstellen von Rezepten, die der Spieler nicht freigeschaltet hat. |
+| `techPointDetectionEnabled` | bool | `true` | Blockiert und meldet das Freischalten von Technologien ohne genügend Technologiepunkte. |
+| `palSphereDetectionEnabled` | bool | `true` | Blockiert und meldet die Auswahl einer Pal-Kugel, die nicht im Inventar ist. |
+| `palStatsDetectionEnabled` | bool | `true` | Meldet das Erhöhen von Pal-Werten über den maximalen Rang. `doActionUponIllegalPalStats` entscheidet, ob Maßnahmen ergriffen werden. |
+| `debugFunctionDetectionEnabled` | bool | `true` | Blockiert und meldet die Debug- und Entwicklerfunktionen des Spiels, etwa das Erzeugen von Pals. |
+| `forgedDamageDetectionEnabled` | bool | `true` | Blockiert und meldet negativen Schaden, Schaden im Namen eines anderen Spielers und das Töten von Pals, ohne ihnen Schaden zuzufügen. |
+| `pvpDetectionEnabled` | bool | `true` | Blockiert und meldet Schaden an anderen Spielern und ihren Pals bei ausgeschaltetem PvP sowie extremen Schaden an ihren Gebäuden. |
+| `liftDetectionEnabled` | bool | `true` | Blockiert und meldet das Hochheben von Spielern, wilden Pals und Pals anderer Spieler. |
+| `dismantleDetectionEnabled` | bool | `true` | Blockiert und meldet den Abbau von Gebäuden anderer Gilden. |
+| `renameDetectionEnabled` | bool | `true` | Blockiert und meldet das Umbenennen anderer Spieler. |
+| `containerAccessDetectionEnabled` | bool | `true` | Blockiert und meldet das Entnehmen von Items aus und das Ablegen in Truhen und Behältern anderer Gilden. |
+| `itemDupeDetectionEnabled` | bool | `true` | Blockiert das Verschieben, Fallenlassen und Kaufen negativer Item-Mengen, mit dem Items vervielfältigt werden. |
+| `inventoryProtectionEnabled` | bool | `true` | Blockiert und meldet das Verschieben, Tauschen, Fallenlassen, Verkaufen, Verbrauchen, Einlagern oder Wegwerfen der Items im Inventar anderer Spieler, die online sind. |
+| `fleaMarketDetectionEnabled` | bool | `true` | Blockiert und meldet Käufe an einem Flohmarktstand im Namen eines anderen Spielers, Käufe zu einem Preis oder einer Menge, die der Stand nicht anbietet, und Änderungen an Ständen anderer Gilden. |
 
 Die `antiDupe...`-Schlüssel werden zur Konfigurationskompatibilität weiterhin erzeugt, die alte AntiDupe-Funktion ist im aktuellen Release-Build jedoch deaktiviert. Verlasse dich nicht auf diese Optionen, bis die Funktion wieder aktiviert wird.
 

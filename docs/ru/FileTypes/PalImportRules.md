@@ -13,6 +13,10 @@
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/Default.json` | Глобальные правила импорта для всех шаблонов Pal. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/<PalID>.json` | Необязательное переопределение для каждого Pal. Найдите [`PalID`](https://paldeck.cc/pals) на Paldeck, а затем используйте этот точный идентификатор в качестве имени файла. Пример: `Anubis.json`. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleOverride.json` | Пример файла, созданного для справки. Это не настоящее правило Pal, пока оно не будет скопировано и переименовано. |
+| `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | Пример `Default.json` с запрещёнными палами и ограничениями, созданный для справки. PalDefender его не читает; скопируйте нужные значения в `Default.json`. |
+
+!!! note "По умолчанию палы не запрещены"
+    Начиная с v1.10.0 создаваемый `Default.json` не запрещает ни одного пала. Старые версии запрещали `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` и `PoseidonOrca`. Если ваш `Default.json` всё ещё запрещает ровно их, PalDefender один раз очищает список. Чтобы снова запретить их, скопируйте `BannedPalIDs` из `ExampleDefault.json`.
 
 ## Ключи
 

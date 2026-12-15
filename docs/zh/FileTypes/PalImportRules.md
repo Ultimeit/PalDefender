@@ -13,6 +13,10 @@ Pal 导入规则用于控制通过命令或 API 操作导入 `PalTemplate.json` 
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/Default.json` | 适用于所有 Pal 模板的全局导入规则。 |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/<PalID>.json` | 可选的单个 Pal 覆盖规则。在 Paldeck 上查询 [`PalID`](https://paldeck.cc/pals)，然后使用该精确 ID 作为文件名。例如：`Anubis.json`。 |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleOverride.json` | 生成的参考示例文件。复制并重命名之前，它不是实际的 Pal 规则。 |
+| `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | 生成的 `Default.json` 参考示例，包含禁止的帕鲁和上限值。PalDefender 不会读取此文件；请将需要的值复制到 `Default.json`。 |
+
+!!! note "默认不禁止任何帕鲁"
+    从 v1.10.0 起，生成的 `Default.json` 不禁止任何帕鲁。旧版本禁止 `SaintCentaur`、`BlackCentaur`、`IceHorse`、`IceHorse_Dark`、`JetDragon`、`NightLady`、`NightLady_Dark` 和 `PoseidonOrca`。如果你的 `Default.json` 仍然恰好禁止这些帕鲁，PalDefender 会清空该列表一次。要重新禁止它们，请从 `ExampleDefault.json` 复制 `BannedPalIDs`。
 
 ## 键
 

@@ -13,6 +13,10 @@ As regras de importação Pal controlam quais arquivos `PalTemplate.json` são p
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/Default.json` | Regras globais de importação para todos os modelos Pal. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/<PalID>.json` | Substituição opcional por Pal. Pesquise [`PalID`](https://paldeck.cc/pals) no Paldeck e use esse ID exato como nome do arquivo. Exemplo: `Anubis.json`. |
 | `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleOverride.json` | Arquivo de exemplo gerado para referência. Não é uma regra Pal real até que seja copiada e renomeada. |
+| `<...>/Pal/Binaries/Win64/PalDefender/Pals/ImportRules/ExampleDefault.json` | Exemplo de `Default.json` com Pals banidos e limites, gerado para referência. O PalDefender não o lê; copie os valores desejados para `Default.json`. |
+
+!!! note "Nenhum Pal é banido por padrão"
+    Desde a v1.10.0, o `Default.json` gerado não bane nenhum Pal. Versões antigas baniam `SaintCentaur`, `BlackCentaur`, `IceHorse`, `IceHorse_Dark`, `JetDragon`, `NightLady`, `NightLady_Dark` e `PoseidonOrca`. Se o seu `Default.json` ainda bane exatamente esses, o PalDefender limpa a lista uma vez. Para bani-los de novo, copie `BannedPalIDs` de `ExampleDefault.json`.
 
 ## Chaves
 
