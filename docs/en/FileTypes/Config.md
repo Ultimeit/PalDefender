@@ -138,11 +138,12 @@
 | `antiVacuumMaxPickupDistance` | float | `800.0` | Maximum permitted pickup distance for protected requests. |
 | `antiVacuumShowBlockMessage` | bool | `true` | Shows a player-facing message when a pickup is blocked. |
 | `antiVacuumBlockMessage` | string | Generated text | Message shown for a blocked remote pickup. |
-| `staminaCheatDetectionEnabled` | bool | `true` | Enables suspicious stamina-action detection. |
+| `staminaCheatDetectionEnabled` | bool | `true` | Reports players who keep sprinting, gliding or jetpack gliding after their stamina has run out. Reports are logged only; no action is taken. |
+| `staminaCheatDetectionThresholdSeconds` | float | `5.0` | How long a player must keep sprinting, gliding or jetpack gliding after their stamina must have run out before they are reported. PalDefender tracks the most stamina a player can have from what they do, using the drain and recovery rates the server measures for them, so server hitches and lag spikes can only make that estimate more lenient. A legitimate player stops when their stamina runs out and waits until it is full again. The minimum is `1.0`. |
 | `baseCampDupeDetectionEnabled` | bool | `true` | Enables base-camp duplication detection. |
-| `damageCheatDetectionEnabled` | bool | `true` | Enables damage cheat detection. |
-| `damageCheatDetectionTolerancePercent` | float | `5.0` | Permitted percentage difference between reported native damage and the reconstructed `BasePower × AttackWithBuff` value. |
-| `damageCheatDetectionWeaponBasePowerMultiplier` | float | `1.5` | Maximum permitted weapon `BasePower` as a multiplier of the equipped weapon's static `AttackValue`. |
+| `damageCheatDetectionEnabled` | bool | `true` | Reports players who send forged damage: server-only damage fields, damage for characters they don't own, a raised attacker level, damage above what their attack stat allows, or weapon power above their strongest equipped weapon. Reports are logged only; no action is taken. |
+| `damageCheatDetectionTolerancePercent` | float | `25.0` | How far reported native damage may exceed the largest value the game can build from `BasePower` and the attacker's attack stat (including attack buffs and the PvP formula), in percent. Attack buffs are not synchronized between client and server, so keep some room. Configs that still have the old default `5.0` are moved to `25.0` once. |
+| `damageCheatDetectionWeaponBasePowerMultiplier` | float | `3.0` | Maximum permitted weapon `BasePower` as a multiplier of the highest static `AttackValue` among the held weapon and the weapons in the player's weapon loadout. The game multiplies weapon damage for melee combo hits and bow charge, so values close to `1.0` report legitimate players. Configs that still have the old default `1.5` are moved to `3.0` once. |
 | `ammoCheatDetectionEnabled` | bool | `true` | Enables ammunition/weapon-state cheat detection. |
 
 The `antiDupe...` keys are still generated for configuration compatibility, but the legacy AntiDupe feature is disabled in the current release build. Do not rely on these controls until the feature is enabled again.
