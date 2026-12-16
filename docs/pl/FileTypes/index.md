@@ -5,6 +5,7 @@ Obecnie obsługiwane:
 * `Config.json`
 * `WhiteList.json`
 * `Banlist.json`
+* `Players.json`
 * `PalTemplate.json`
 * `PalSummon.json`
 * `Pals/ImportRules/*.json`
@@ -41,6 +42,18 @@ Przechowuje wpisy banów PalDefender używane do banowania, usuwania banów, blo
 
 * Zamiast ręcznie edytować plik, używaj `/ban`, `/unban`, `/banip`, `/unbanip` lub REST API.
 * Jeśli musisz edytować go ręcznie, najpierw zatrzymaj serwer albo po zmianach wczytaj ponownie konfigurację.
+* Jeśli PalDefender nie może odczytać tego pliku (lub `WhiteList.json`), na przykład po literówce, zachowuje wczytane wpisy i nie nadpisuje pliku. Popraw plik, a potem użyj `/reloadcfg`.
+
+---
+
+### 👤 `Players.json`
+
+Zawiera listę wszystkich graczy, którzy dołączyli do serwera, także tych offline.
+
+* Dla każdego konta: każda użyta nazwa i adres IP, z czasem pierwszego i ostatniego pojawienia się.
+* Gracze korzystający z tego samego adresu IP, na przykład w jednym domu, są zapisywani osobno.
+* PalDefender zapisuje plik co 30 sekund i chwilę po wyjściu gracza. Ustaw `savePlayerIPs` na `false` w `Config.json`, aby pominąć adresy IP.
+* Jeśli PalDefender nie może odczytać pliku, zmienia jego nazwę na `Players.json.broken` i zaczyna nową listę.
 
 ---
 

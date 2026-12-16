@@ -39,7 +39,7 @@ utilisez <https://paldeck.cc/creator> pour créer ces fichiers beaucoup plus fac
 ## Jeu d'instructions
 
 1. Créez un fichier JSON par Pal personnalisé dans `<...>/Pal/Binaries/Win64/PalDefender/Pals/Templates/`.
-2. Utilisez un nom de fichier unique, par exemple `RaidRewardAnubis.json`. Les commandes peuvent généralement utiliser `RaidRewardAnubis` ou `RaidRewardAnubis.json`.
+2. Utilisez un nom de fichier unique, par exemple `RaidRewardAnubis.json`. Les commandes peuvent généralement utiliser `RaidRewardAnubis` ou `RaidRewardAnubis.json`. Les sous-dossiers fonctionnent, par exemple `Bosses/RaidRewardAnubis` ; les noms qui sortent du dossier `Templates` (`../`) sont refusés.
 3. Incluez toujours `PalID`. Tout le reste est facultatif, mais les valeurs manquantes utilisent les valeurs par défaut PalDefender ou Palworld.
 4. Gardez `Level` à `1` ou plus et `PartnerSkillLevel` à `1` ou plus.
 5. Placez les attaques équipées dans `ActiveSkills` et les autres attaques connues dans `LearntSkills`. PalDefender ne déplace plus les entrées actives supplémentaires vers les compétences apprises.

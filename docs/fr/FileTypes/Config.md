@@ -5,6 +5,8 @@
 !!! note "Paramètres générés"
     PalDefender réécrit le paramètre actuel défini dans ce fichier. Les clés non répertoriées ci-dessous sont obsolètes, réservées à la migration ou indisponibles dans la version publique actuelle.
 
+Si PalDefender ne peut pas lire `Config.json`, par exemple après une faute de frappe, il garde les paramètres actuels et n'écrase pas le fichier. Corrigez le fichier, puis utilisez `/reloadcfg`.
+
 ## Général et application
 
 | Clé | Type | Par défaut | Descriptif |
@@ -32,6 +34,7 @@
 | `logRCON` | bool | `false` | Enregistre les commandes RCON. |
 | `logPlayerUID` | bool | `false` | Inclut PlayerUID dans les journaux pertinents et les webhooks anti-triche. |
 | `logPlayerIP` | bool | `true` | Inclut les adresses IP dans les journaux pertinents et les webhooks anti-triche. |
+| `savePlayerIPs` | bool | `true` | Enregistre dans `Players.json` les adresses IP utilisées par les joueurs. Avec `false`, le fichier ne contient aucune adresse IP. |
 | `logPlayerDeaths` | bool | `true` | Enregistre les morts et les meurtres de joueurs. |
 | `logPlayerLogins` | bool | `true` | Enregistre les arrivées et départs des joueurs. |
 | `logPlayerBuildings` | bool | `true` | Les journaux prennent en charge les activités de construction, d’annulation, de démantèlement et de déplacement de Palbox. |

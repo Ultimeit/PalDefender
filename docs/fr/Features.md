@@ -1,6 +1,6 @@
 # Caractéristiques et état actuel
 
-Cette page résume les commutateurs de fonctionnalités destinés à l'utilisateur dans PalDefender 1.10.0. Pour connaître les valeurs par défaut exactes, voir [`Config.json`](./FileTypes/Config.md).
+Cette page résume les commutateurs de fonctionnalités destinés à l'utilisateur dans PalDefender 1.10.1. Pour connaître les valeurs par défaut exactes, voir [`Config.json`](./FileTypes/Config.md).
 
 ## Protection active
 
@@ -20,6 +20,7 @@ La fonctionnalité héritée contrôlée par les clés `antiDupe...` est compil�
 - `/findbases` fournit une file d'attente de révision interactive pour les bases empty/inactive.
 - PalSummons prend en charge les noms de rencontre, les contrôles AI/damage-meter, les multiplicateurs de statistiques, la capture conditionnelle, les résultats de classement et les récompenses configurables. Voir [`PalSummon.json`](./FileTypes/PalSummon.md).
 - `logFleaMarket` enregistre les offres et les achats du marché aux puces. `logSummonDamage` enregistre chaque coup porté à ou par un Pal invoqué dans `Logs/SummonDamage`, et `logAllDamage` (désactivé par défaut) enregistre chaque coup dans `Logs/Damage`.
+- `Players.json` liste tous les joueurs qui ont rejoint le serveur, avec les noms et adresses IP qu'ils ont utilisés. `savePlayerIPs` permet de ne pas enregistrer les adresses IP. Voir [Types de fichiers](./FileTypes/index.md).
 - Les destinations Discord sont configurées sous `PalWebhooks` et couvrent le chat, les commandes, les décès, joins/leaves, les invocations, les événements de plate-forme pétrolière et les détections anti-triche.
 
 ## Battement de coeur

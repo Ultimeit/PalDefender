@@ -5,6 +5,8 @@
 !!! note "Generated settings"
     PalDefender writes the current setting set back to this file. Keys not listed below are obsolete, migration-only, or unavailable in the current public build.
 
+If PalDefender cannot read `Config.json`, for example after a typo, it keeps the settings it has and does not save over the file. Fix the file, then use `/reloadcfg`.
+
 ## General and enforcement
 
 | Key | Type | Default | Description |
@@ -32,6 +34,7 @@
 | `logRCON` | bool | `false` | Logs RCON commands. |
 | `logPlayerUID` | bool | `false` | Includes PlayerUID in relevant logs and anti-cheat webhooks. |
 | `logPlayerIP` | bool | `true` | Includes IP addresses in relevant logs and anti-cheat webhooks. |
+| `savePlayerIPs` | bool | `true` | Saves the IP addresses players used in `Players.json`. With `false`, the file has no IP addresses. |
 | `logPlayerDeaths` | bool | `true` | Logs player deaths and kills. |
 | `logPlayerLogins` | bool | `true` | Logs player joins and leaves. |
 | `logPlayerBuildings` | bool | `true` | Logs supported build, cancellation, dismantle, and Palbox-move activity. |

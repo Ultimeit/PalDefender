@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-Файл PalSummon определяет встречу с фиксированным местоположением, запускаемую с помощью `/summon <filename>`. Сохраняйте файлы в `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`, а ссылки на PalTemplates — в `Pals/Templates/`.
+Файл PalSummon определяет встречу с фиксированным местоположением, запускаемую с помощью `/summon <filename>`. Сохраняйте файлы в `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`, а ссылки на PalTemplates — в `Pals/Templates/`. Имена, ведущие за пределы этих папок (`../`), отклоняются.
 
 !!! tip "Поиск идентификаторов"
     Используйте [paldeck.cc/pals](https://paldeck.cc/pals) для `PalID`, [paldeck.cc/passives](https://paldeck.cc/passives) для пассивных способностей и [paldeck.cc/skills](https://paldeck.cc/skills) для идентификаторов навыков, используемых в указанном шаблоне.

@@ -1,6 +1,6 @@
 # 特徴と現状
 
-このページには、PalDefender 1.10.0 のユーザー向け機能スイッチがまとめられています。正確なデフォルトについては、[`Config.json`](./FileTypes/Config.md) を参照してください。
+このページには、PalDefender 1.10.1 のユーザー向け機能スイッチがまとめられています。正確なデフォルトについては、[`Config.json`](./FileTypes/Config.md) を参照してください。
 
 ## アクティブな保護
 
@@ -20,6 +20,7 @@
 - `/findbases` は、空の/非アクティブなベースの対話型レビュー キューを提供します。
 - PalSummon は、遭遇名、AI/ダメージ メーター コントロール、ステータス乗数、条件付きキャプチャ、ランク結果、および設定可能な報酬をサポートしています。 [`PalSummon.json`](./FileTypes/PalSummon.md) を参照してください。
 - `logFleaMarket` はフリーマーケットの出品と購入をログに記録します。`logSummonDamage` は召喚されたパルへの攻撃とパルからの攻撃をすべて `Logs/SummonDamage` に記録し、`logAllDamage`（デフォルトは無効）はすべての攻撃を `Logs/Damage` に記録します。
+- `Players.json` には、参加したすべてのプレイヤーと、使用した名前と IP アドレスが記録されます。`savePlayerIPs` で IP アドレスを除外できます。[ファイルタイプ](./FileTypes/index.md) を参照してください。
 - Discord の送信先は `PalWebhooks` で設定し、チャット、コマンド、死亡、参加・退出、召喚、オイルリグイベント、アンチチート検出を通知できます。
 
 ## ハートビート

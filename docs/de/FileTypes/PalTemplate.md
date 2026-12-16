@@ -39,7 +39,7 @@ Mit <https://paldeck.cc/creator> kannst du diese Dateien deutlich einfacher erst
 ## Anleitung
 
 1. Erstelle pro benutzerdefiniertem Pal eine JSON-Datei in `<...>/Pal/Binaries/Win64/PalDefender/Pals/Templates/`.
-2. Nutze einen eindeutigen Dateinamen, zum Beispiel `RaidRewardAnubis.json`. Befehle können meist `RaidRewardAnubis` oder `RaidRewardAnubis.json` verwenden.
+2. Nutze einen eindeutigen Dateinamen, zum Beispiel `RaidRewardAnubis.json`. Befehle können meist `RaidRewardAnubis` oder `RaidRewardAnubis.json` verwenden. Unterordner funktionieren, zum Beispiel `Bosses/RaidRewardAnubis`; Namen, die aus dem Ordner `Templates` hinausführen (`../`), werden abgelehnt.
 3. `PalID` muss immer vorhanden sein. Alles andere ist optional; fehlende Werte verwenden die Standardwerte von PalDefender oder Palworld.
 4. `Level` und `PartnerSkillLevel` müssen jeweils `1` oder höher sein.
 5. Trage ausgerüstete Angriffe in `ActiveSkills` und andere bekannte Angriffe in `LearntSkills` ein. Zusätzliche aktive Einträge werden nicht mehr verschoben.

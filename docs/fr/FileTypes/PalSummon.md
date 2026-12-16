@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-Un fichier PalSummon définit une rencontre à emplacement fixe lancée avec `/summon <filename>`. Stockez les fichiers dans `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` et les PalTemplates référencés dans `Pals/Templates/`.
+Un fichier PalSummon définit une rencontre à emplacement fixe lancée avec `/summon <filename>`. Stockez les fichiers dans `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` et les PalTemplates référencés dans `Pals/Templates/`. Les noms qui sortent de ces dossiers (`../`) sont refusés.
 
 !!! tip "Recherche d’identifiants"
     Utilisez [paldeck.cc/pals](https://paldeck.cc/pals) pour `PalID`, [paldeck.cc/passives](https://paldeck.cc/passives) pour les passifs et [paldeck.cc/skills](https://paldeck.cc/skills) pour les ID de compétences utilisés par le modèle référencé.

@@ -1,6 +1,6 @@
 # Funktionen und aktueller Stand
 
-Diese Seite fasst die benutzerrelevanten Funktionsschalter in PalDefender 1.10.0 zusammen. Die genauen Standardwerte findest du unter [`Config.json`](./FileTypes/Config.md).
+Diese Seite fasst die benutzerrelevanten Funktionsschalter in PalDefender 1.10.1 zusammen. Die genauen Standardwerte findest du unter [`Config.json`](./FileTypes/Config.md).
 
 ## Aktive Schutzfunktionen
 
@@ -20,6 +20,7 @@ Die alte, durch die `antiDupe...`-Schlüssel gesteuerte Funktion ist im aktuelle
 - `/findbases` bietet eine interaktive Prüfliste für leere bzw. inaktive Basen.
 - PalSummons unterstützen Begegnungsnamen, KI-/Schadensmesser-Steuerung, Statusmultiplikatoren, bedingtes Fangen, Ranglisten und konfigurierbare Belohnungen. Siehe [`PalSummon.json`](./FileTypes/PalSummon.md).
 - `logFleaMarket` protokolliert Angebote und Käufe auf dem Flohmarkt. `logSummonDamage` protokolliert jeden Treffer an und von beschworenen Pals in `Logs/SummonDamage`, und `logAllDamage` (standardmäßig aus) protokolliert jeden Treffer in `Logs/Damage`.
+- `Players.json` listet jeden Spieler, der beigetreten ist, mit den Namen und IP-Adressen, die er benutzt hat. `savePlayerIPs` lässt die IP-Adressen weg. Siehe [Dateitypen](./FileTypes/index.md).
 - Discord-Ziele werden unter `PalWebhooks` konfiguriert und unterstützen Chat, Befehle, Todesfälle, Verbindungen, Summons, Oil-Rig-Ereignisse und AntiCheat-Erkennungen.
 
 ## Heartbeat

@@ -38,6 +38,8 @@ Les règles d'importation Pal contrôlent quels fichiers `PalTemplate.json` sont
 | `PalSouls` | object | Valeurs d'âme Pal maximales autorisées : `Health`, `Attack`, `Defense`, `CraftSpeed`. |
 | `IVs` | object | Valeurs IV maximales autorisées : `Health`, `AttackMelee`, `AttackShot`, `Defense`. |
 
+Chaque limite va jusqu'à 255. Une valeur plus élevée compte comme 255, et PalDefender écrit un avertissement dans le journal.
+
 ## Jeu d'instructions
 
 1. Commencez par `Default.json`. Utilisez-le pour la politique à l'échelle du serveur.

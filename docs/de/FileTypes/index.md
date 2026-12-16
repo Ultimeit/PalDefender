@@ -5,6 +5,7 @@ Derzeit unterstützt:
 * `Config.json`
 * `WhiteList.json`
 * `Banlist.json`
+* `Players.json`
 * `PalTemplate.json`
 * `PalSummon.json`
 * `Pals/ImportRules/*.json`
@@ -41,6 +42,18 @@ Speichert PalDefender-Sperreinträge, die von Sperr-, Entsperr-, IP-Sperr- und R
 
 * Verwende vorzugsweise `/ban`, `/unban`, `/banip`, `/unbanip` oder die REST-API, statt diese Datei manuell zu bearbeiten.
 * Wenn du sie manuell bearbeiten musst, stoppe zuerst den Server oder lade die Konfiguration nach der Aenderung neu.
+* Kann PalDefender diese Datei (oder `WhiteList.json`) nicht lesen, zum Beispiel nach einem Tippfehler, behält es die geladenen Einträge und speichert nicht über die Datei. Korrigiere die Datei und nutze dann `/reloadcfg`.
+
+---
+
+### 👤 `Players.json`
+
+Listet jeden Spieler, der dem Server beigetreten ist, auch Spieler, die offline sind.
+
+* Für jedes Konto: jeder benutzte Name und jede IP-Adresse, mit dem ersten und dem letzten Mal, an dem sie gesehen wurden.
+* Spieler mit derselben IP-Adresse, etwa in einem Haushalt, bleiben getrennt.
+* PalDefender speichert die Datei alle 30 Sekunden und kurz nachdem ein Spieler den Server verlässt. Setze `savePlayerIPs` in `Config.json` auf `false`, damit sie keine IP-Adressen enthält.
+* Kann PalDefender die Datei nicht lesen, benennt es sie in `Players.json.broken` um und beginnt eine neue Liste.
 
 ---
 

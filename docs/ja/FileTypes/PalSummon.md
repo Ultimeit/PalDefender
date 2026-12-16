@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-PalSummon ファイルは、`/summon <filename>` で起動される固定場所での遭遇を定義します。ファイルを `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` に保存し、参照された PalTemplate を `Pals/Templates/` に保存します。
+PalSummon ファイルは、`/summon <filename>` で起動される固定場所での遭遇を定義します。ファイルを `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` に保存し、参照された PalTemplate を `Pals/Templates/` に保存します。これらのフォルダーの外を指す名前（`../`）は拒否されます。
 
 !!! tip "ID検索"
     `PalID` には [paldeck.cc/pals](https://paldeck.cc/pals)、パッシブには [paldeck.cc/passives](https://paldeck.cc/passives)、参照テンプレートで使用されるスキル ID には [paldeck.cc/skills](https://paldeck.cc/skills) を使用します。

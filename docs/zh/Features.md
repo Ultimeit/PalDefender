@@ -1,6 +1,6 @@
 # 功能与当前状态
 
-本页概述 PalDefender 1.10.0 中面向用户的功能开关。准确的默认值请参阅 [`Config.json`](./FileTypes/Config.md)。
+本页概述 PalDefender 1.10.1 中面向用户的功能开关。准确的默认值请参阅 [`Config.json`](./FileTypes/Config.md)。
 
 ## 当前启用的防护
 
@@ -20,6 +20,7 @@
 - `/findbases` 提供用于检查空置或不活跃基地的交互式队列。
 - PalSummon 支持遭遇名称、AI/伤害统计控制、属性倍率、条件捕获、排名结果和可配置奖励。请参阅 [`PalSummon.json`](./FileTypes/PalSummon.md)。
 - `logFleaMarket` 记录跳蚤市场的上架和购买。`logSummonDamage` 将召唤帕鲁受到和造成的每次攻击记录到 `Logs/SummonDamage`，`logAllDamage`（默认关闭）将每次攻击记录到 `Logs/Damage`。
+- `Players.json` 列出所有加入过的玩家，以及他们使用过的名称和 IP 地址。`savePlayerIPs` 可以不保存 IP 地址。请参阅[文件类型](./FileTypes/index.md)。
 - Discord 目标在 `PalWebhooks` 中配置，涵盖聊天、命令、死亡、加入/离开、召唤、Oil Rig 事件和反作弊检测。
 
 ## Heartbeat

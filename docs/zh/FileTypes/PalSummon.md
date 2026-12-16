@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-PalSummon 文件定义一个固定地点的遭遇，可通过 `/summon <文件名>` 启动。将文件保存到 `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`，被引用的 PalTemplate 则保存在 `Pals/Templates/`。
+PalSummon 文件定义一个固定地点的遭遇，可通过 `/summon <文件名>` 启动。将文件保存到 `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`，被引用的 PalTemplate 则保存在 `Pals/Templates/`。指向这些文件夹之外的名称（`../`）会被拒绝。
 
 !!! tip "ID 查询"
     使用 [paldeck.cc/pals](https://paldeck.cc/pals) 查询 `PalID`，[paldeck.cc/passives](https://paldeck.cc/passives) 查询被动词条，[paldeck.cc/skills](https://paldeck.cc/skills) 查询模板使用的技能 ID。

@@ -5,6 +5,8 @@
 !!! note "自动生成的设置"
     PalDefender 会把当前设置集写回此文件。下面未列出的键已经过时、仅用于迁移，或在当前公开构建中不可用。
 
+如果 PalDefender 无法读取 `Config.json`（例如有拼写错误），它会保留当前设置，并且不会覆盖该文件。请修正文件，然后使用 `/reloadcfg`。
+
 ## 常规与处理措施
 
 | 键 | 类型 | 默认值 | 说明 |
@@ -32,6 +34,7 @@
 | `logRCON` | bool | `false` | 记录 RCON 命令。 |
 | `logPlayerUID` | bool | `false` | 在相关日志和反作弊 webhook 中包含 PlayerUID。 |
 | `logPlayerIP` | bool | `true` | 在相关日志和反作弊 webhook 中包含 IP 地址。 |
+| `savePlayerIPs` | bool | `true` | 在 `Players.json` 中保存玩家使用过的 IP 地址。设为 `false` 时，文件中不含 IP 地址。 |
 | `logPlayerDeaths` | bool | `true` | 记录玩家死亡和击杀。 |
 | `logPlayerLogins` | bool | `true` | 记录玩家加入和离开。 |
 | `logPlayerBuildings` | bool | `true` | 记录受支持的建造、取消、拆除和 Palbox 移动活动。 |

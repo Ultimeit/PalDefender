@@ -1,6 +1,6 @@
 # Features and current status
 
-This page summarizes the user-facing feature switches in PalDefender 1.10.0. For exact defaults, see [`Config.json`](./FileTypes/Config.md).
+This page summarizes the user-facing feature switches in PalDefender 1.10.1. For exact defaults, see [`Config.json`](./FileTypes/Config.md).
 
 ## Active protection
 
@@ -20,6 +20,7 @@ The legacy feature controlled by the `antiDupe...` keys is compiled out of the c
 - `/findbases` provides an interactive review queue for empty/inactive bases.
 - PalSummons support encounter names, AI/damage-meter controls, stat multipliers, conditional capture, rank results, and configurable rewards. See [`PalSummon.json`](./FileTypes/PalSummon.md).
 - `logFleaMarket` logs flea market listings and purchases. `logSummonDamage` logs every hit on and by summoned Pals to `Logs/SummonDamage`, and `logAllDamage` (off by default) logs every hit to `Logs/Damage`.
+- `Players.json` lists every player who has joined, with the names and IP addresses they used. `savePlayerIPs` leaves the IP addresses out. See [File Types](./FileTypes/index.md).
 - Discord destinations are configured under `PalWebhooks` and cover chat, commands, deaths, joins/leaves, summons, Oil Rig events, and anti-cheat detections.
 
 ## Heartbeat

@@ -5,6 +5,8 @@
 !!! note "자동으로 기록되는 설정"
     PalDefender는 현재 설정 항목을 이 파일에 다시 기록합니다. 아래에 없는 키는 폐기되었거나, 이전 설정을 변환할 때만 사용하거나, 현재 공개 빌드에서 사용할 수 없는 항목입니다.
 
+오타 등으로 PalDefender가 `Config.json`을 읽지 못하면 현재 설정을 유지하고 파일을 덮어쓰지 않습니다. 파일을 고친 다음 `/reloadcfg`를 사용하세요.
+
 ## 일반 설정 및 제재
 
 | 키 | 자료형 | 기본값 | 설명 |
@@ -32,6 +34,7 @@
 | `logRCON` | 불리언 | `false` | RCON 명령어를 기록합니다. |
 | `logPlayerUID` | 불리언 | `false` | 관련 로그와 부정행위 감지 웹훅에 PlayerUID를 포함합니다. |
 | `logPlayerIP` | 불리언 | `true` | 관련 로그와 부정행위 감지 웹훅에 IP 주소를 포함합니다. |
+| `savePlayerIPs` | 불리언 | `true` | 플레이어가 사용한 IP 주소를 `Players.json`에 저장합니다. `false`이면 파일에 IP 주소가 들어가지 않습니다. |
 | `logPlayerDeaths` | 불리언 | `true` | 플레이어 사망 및 처치를 기록합니다. |
 | `logPlayerLogins` | 불리언 | `true` | 플레이어 접속 및 퇴장을 기록합니다. |
 | `logPlayerBuildings` | 불리언 | `true` | 지원되는 건설, 취소, 해체 및 팰 상자 이동 활동을 기록합니다. |

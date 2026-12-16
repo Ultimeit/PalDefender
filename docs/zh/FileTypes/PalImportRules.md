@@ -38,6 +38,8 @@ Pal 导入规则用于控制通过命令或 API 操作导入 `PalTemplate.json` 
 | `PalSouls` | object | 允许的 Pal 魂强化上限：`Health`、`Attack`、`Defense`、`CraftSpeed`。 |
 | `IVs` | object | 允许的 IV 上限：`Health`、`AttackMelee`、`AttackShot`、`Defense`。 |
 
+每个上限最多为 255。更大的值按 255 处理，PalDefender 会在日志中记录警告。
+
 ## 操作说明
 
 1. 从 `Default.json` 开始。将它用于服务器全局规则。

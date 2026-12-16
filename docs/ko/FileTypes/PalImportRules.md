@@ -38,6 +38,8 @@
 | `PalSouls` | 객체 | 팰 영혼 강화 수치의 상한입니다: `Health`, `Attack`, `Defense`, `CraftSpeed`. |
 | `IVs` | 객체 | 개체값(IV)의 상한입니다: `Health`, `AttackMelee`, `AttackShot`, `Defense`. |
 
+각 제한값은 최대 255입니다. 더 큰 값은 255로 처리되며, PalDefender가 경고를 로그에 남깁니다.
+
 ## 작성 지침
 
 1. 먼저 `Default.json`에서 서버 전체에 적용할 정책을 설정하세요.

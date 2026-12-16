@@ -5,6 +5,8 @@
 !!! note "Configurações geradas"
     PalDefender grava a configuração atual definida de volta neste arquivo. As chaves não listadas abaixo são obsoletas, apenas para migração ou não estão disponíveis na versão pública atual.
 
+Se o PalDefender não conseguir ler o `Config.json`, por exemplo após um erro de digitação, ele mantém as configurações atuais e não sobrescreve o arquivo. Corrija o arquivo e use `/reloadcfg`.
+
 ## Geral e aplicação
 
 | Chave | Tipo | Padrão | Descrição |
@@ -32,6 +34,7 @@
 | `logRCON` | bool | `false` | Registra comandos RCON. |
 | `logPlayerUID` | bool | `false` | Inclui PlayerUID em logs relevantes e webhooks anti-cheat. |
 | `logPlayerIP` | bool | `true` | Inclui endereços IP em logs relevantes e webhooks anti-cheat. |
+| `savePlayerIPs` | bool | `true` | Salva em `Players.json` os endereços IP que os jogadores usaram. Com `false`, o arquivo não contém endereços IP. |
 | `logPlayerDeaths` | bool | `true` | Registra mortes e mortes de jogadores. |
 | `logPlayerLogins` | bool | `true` | Registra o jogador entrando e saindo. |
 | `logPlayerBuildings` | bool | `true` | Os registros suportam atividades de construção, cancelamento, desmontagem e movimentação de Palbox. |

@@ -5,6 +5,7 @@
 * `Config.json`
 * `WhiteList.json`
 * `Banlist.json`
+* `Players.json`
 * `PalTemplate.json`
 * `PalSummon.json`
 * `Pals/ImportRules/*.json`
@@ -41,6 +42,18 @@
 
 * 优先使用 `/ban`、`/unban`、`/banip`、`/unbanip` 或 REST API，而不是手动编辑此文件。
 * 如果必须手动编辑，请先停止服务器，或在修改后重新加载配置。
+* 如果 PalDefender 无法读取此文件（或 `WhiteList.json`），例如有拼写错误，它会保留已加载的条目，并且不会覆盖该文件。请修正文件，然后使用 `/reloadcfg`。
+
+---
+
+### 👤 `Players.json`
+
+列出所有加入过服务器的玩家，包括离线玩家。
+
+* 每个账号使用过的所有名称和 IP 地址，以及首次和最后一次出现的时间。
+* 共用同一 IP 地址的玩家（例如同一家庭）会分开记录。
+* PalDefender 每 30 秒保存一次，并在玩家离开后不久保存。若不想保存 IP 地址，请在 `Config.json` 中将 `savePlayerIPs` 设为 `false`。
+* 如果 PalDefender 无法读取该文件，会将其重命名为 `Players.json.broken` 并开始新的列表。
 
 ---
 

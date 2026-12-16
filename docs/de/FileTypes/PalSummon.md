@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-Eine PalSummon-Datei definiert eine Begegnung an einem festen Ort, die mit `/summon <Dateiname>` gestartet wird. Speichere die Dateien unter `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` und referenzierte PalTemplates unter `Pals/Templates/`.
+Eine PalSummon-Datei definiert eine Begegnung an einem festen Ort, die mit `/summon <Dateiname>` gestartet wird. Speichere die Dateien unter `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` und referenzierte PalTemplates unter `Pals/Templates/`. Namen, die aus diesen Ordnern hinausführen (`../`), werden abgelehnt.
 
 !!! tip "ID-Suche"
     Nutze [paldeck.cc/pals](https://paldeck.cc/pals) für `PalID`, [paldeck.cc/passives](https://paldeck.cc/passives) für Passives und [paldeck.cc/skills](https://paldeck.cc/skills) für Skill-IDs des referenzierten Templates.

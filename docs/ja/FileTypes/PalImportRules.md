@@ -38,6 +38,8 @@ Pal インポート ルールは、コマンドまたは API アクションに�
 | `PalSouls` | object |許容される最大 Pal ソウル値: `Health`、`Attack`、`Defense`、`CraftSpeed`。 |
 | `IVs` | object |許可される最大 IV 値: `Health`、`AttackMelee`、`AttackShot`、`Defense`。 |
 
+各上限は 255 までです。それより大きい値は 255 として扱われ、PalDefender は警告をログに記録します。
+
 ## 命令セット
 
 1. `Default.json` から始めます。サーバー全体のポリシーに使用します。

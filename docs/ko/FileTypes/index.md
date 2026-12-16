@@ -5,6 +5,7 @@
 * `Config.json`
 * `WhiteList.json`
 * `Banlist.json`
+* `Players.json`
 * `PalTemplate.json`
 * `PalSummon.json`
 * `Pals/ImportRules/*.json`
@@ -41,6 +42,18 @@
 
 * 파일을 직접 수정하기보다는 `/ban`, `/unban`, `/banip`, `/unbanip` 또는 REST API를 사용하세요.
 * 직접 수정해야 한다면 먼저 서버를 중지하거나, 수정 후 설정을 다시 불러오세요.
+* 오타 등으로 PalDefender가 이 파일(또는 `WhiteList.json`)을 읽지 못하면 불러온 항목을 유지하고 파일을 덮어쓰지 않습니다. 파일을 고친 다음 `/reloadcfg`를 사용하세요.
+
+---
+
+### 👤 `Players.json`
+
+서버에 접속한 모든 플레이어를 오프라인 플레이어까지 포함해 기록합니다.
+
+* 계정마다 사용한 모든 이름과 IP 주소, 처음과 마지막으로 확인된 시간을 저장합니다.
+* 같은 IP 주소를 쓰는 플레이어(예: 같은 가정)도 따로 기록됩니다.
+* PalDefender는 30초마다, 그리고 플레이어가 나간 직후에 저장합니다. IP 주소를 빼려면 `Config.json`에서 `savePlayerIPs`를 `false`로 설정하세요.
+* PalDefender가 파일을 읽지 못하면 이름을 `Players.json.broken`으로 바꾸고 새 목록을 시작합니다.
 
 ---
 

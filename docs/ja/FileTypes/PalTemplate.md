@@ -39,7 +39,7 @@
 ## 命令セット
 
 1. `<...>/Pal/Binaries/Win64/PalDefender/Pals/Templates/` のカスタム Pal ごとに 1 つの JSON ファイルを作成します。
-2. `RaidRewardAnubis.json` などの一意のファイル名を使用します。コマンドでは通常、`RaidRewardAnubis` または `RaidRewardAnubis.json` を使用できます。
+2. `RaidRewardAnubis.json` などの一意のファイル名を使用します。コマンドでは通常、`RaidRewardAnubis` または `RaidRewardAnubis.json` を使用できます。サブフォルダーも使用できます（例: `Bosses/RaidRewardAnubis`）。`Templates` フォルダーの外を指す名前（`../`）は拒否されます。
 3. `PalID` を必ず含めてください。それ以外はすべてオプションですが、値が欠落している場合は、デフォルトの PalDefender または Palworld が使用されます。
 4. `Level` を `1` 以上、`PartnerSkillLevel` を `1` 以上に保ちます。
 5. 装備されている攻撃を `ActiveSkills` に、その他の既知の攻撃を `LearntSkills` に入力します。 PalDefender は、追加のアクティブなエントリを学習済みスキルに移動しなくなりました。

@@ -5,6 +5,8 @@
 !!! note "Generierte Einstellungen"
     PalDefender schreibt den aktuellen Einstellungssatz in diese Datei zurück. Nicht aufgeführte Schlüssel sind veraltet, dienen nur der Migration oder sind im aktuellen öffentlichen Build nicht verfügbar.
 
+Kann PalDefender `Config.json` nicht lesen, zum Beispiel nach einem Tippfehler, behält es die aktuellen Einstellungen und speichert nicht über die Datei. Korrigiere die Datei und nutze dann `/reloadcfg`.
+
 ## Allgemeines und Maßnahmen
 
 | Schlüssel | Typ | Standard | Beschreibung |
@@ -32,6 +34,7 @@
 | `logRCON` | bool | `false` | Protokolliert RCON-Befehle. |
 | `logPlayerUID` | bool | `false` | Nimmt die PlayerUID in relevante Logs und AntiCheat-Webhooks auf. |
 | `logPlayerIP` | bool | `true` | Nimmt IP-Adressen in relevante Logs und AntiCheat-Webhooks auf. |
+| `savePlayerIPs` | bool | `true` | Speichert die IP-Adressen, die Spieler benutzt haben, in `Players.json`. Bei `false` enthält die Datei keine IP-Adressen. |
 | `logPlayerDeaths` | bool | `true` | Protokolliert Spielertode und Kills. |
 | `logPlayerLogins` | bool | `true` | Protokolliert Beitritte und Verlassen. |
 | `logPlayerBuildings` | bool | `true` | Protokolliert unterstützte Bau-, Abbruch-, Demontage- und Palbox-Verschiebeaktionen. |

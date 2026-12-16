@@ -5,6 +5,8 @@
 !!! note "Automatycznie zapisywane ustawienia"
     PalDefender zapisuje bieżący zestaw ustawień do tego pliku. Klucze niewymienione poniżej są przestarzałe, służą wyłącznie migracji lub nie są dostępne w obecnej publicznej kompilacji.
 
+Jeśli PalDefender nie może odczytać `Config.json`, na przykład po literówce, zachowuje bieżące ustawienia i nie nadpisuje pliku. Popraw plik, a potem użyj `/reloadcfg`.
+
 ## Ustawienia ogólne i kary
 
 | Klucz | Typ | Wartość domyślna | Opis |
@@ -32,6 +34,7 @@
 | `logRCON` | wartość logiczna | `false` | Zapisuje polecenia RCON. |
 | `logPlayerUID` | wartość logiczna | `false` | Dodaje PlayerUID do odpowiednich logów i webhooków ochrony przed oszustwami. |
 | `logPlayerIP` | wartość logiczna | `true` | Dodaje adresy IP do odpowiednich logów i webhooków ochrony przed oszustwami. |
+| `savePlayerIPs` | wartość logiczna | `true` | Zapisuje w `Players.json` adresy IP używane przez graczy. Przy `false` plik nie zawiera adresów IP. |
 | `logPlayerDeaths` | wartość logiczna | `true` | Zapisuje zgony i zabójstwa graczy. |
 | `logPlayerLogins` | wartość logiczna | `true` | Zapisuje dołączanie i opuszczanie serwera przez graczy. |
 | `logPlayerBuildings` | wartość logiczna | `true` | Zapisuje obsługiwane akcje budowania, anulowania, rozbierania i przenoszenia Palboxa. |

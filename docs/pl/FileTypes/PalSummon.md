@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-Plik PalSummon definiuje walkę w stałym miejscu, uruchamianą przez `/summon <filename>`. Zapisz go w `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`, a wskazane szablony PalTemplate w `Pals/Templates/`.
+Plik PalSummon definiuje walkę w stałym miejscu, uruchamianą przez `/summon <filename>`. Zapisz go w `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`, a wskazane szablony PalTemplate w `Pals/Templates/`. Nazwy wskazujące poza te foldery (`../`) są odrzucane.
 
 !!! tip "Wyszukiwanie identyfikatorów"
     `PalID` znajdziesz na [paldeck.cc/pals](https://paldeck.cc/pals), cechy pasywne na [paldeck.cc/passives](https://paldeck.cc/passives), a ID umiejętności użytych w szablonie na [paldeck.cc/skills](https://paldeck.cc/skills).

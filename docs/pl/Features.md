@@ -1,6 +1,6 @@
 # Funkcje i aktualny stan
 
-Ta strona podsumowuje funkcje konfigurowane przez użytkownika w PalDefender 1.10.0. Dokładne wartości domyślne znajdziesz w opisie [`Config.json`](./FileTypes/Config.md).
+Ta strona podsumowuje funkcje konfigurowane przez użytkownika w PalDefender 1.10.1. Dokładne wartości domyślne znajdziesz w opisie [`Config.json`](./FileTypes/Config.md).
 
 ## Aktywna ochrona
 
@@ -20,6 +20,7 @@ Starsza funkcja sterowana kluczami `antiDupe...` nie jest kompilowana do obecneg
 - `/findbases` tworzy interaktywną kolejkę do przeglądania pustych lub nieaktywnych baz.
 - PalSummon obsługuje nazwy walk, ustawienia AI i pomiaru obrażeń, mnożniki statystyk, warunkowe chwytanie, wyniki rankingu i konfigurowalne nagrody. Zobacz [`PalSummon.json`](./FileTypes/PalSummon.md).
 - `logFleaMarket` zapisuje oferty i zakupy na pchlim targu. `logSummonDamage` zapisuje każde trafienie zadane przywołanym Palom i przez nie w `Logs/SummonDamage`, a `logAllDamage` (domyślnie wyłączone) zapisuje każde trafienie w `Logs/Damage`.
+- `Players.json` zawiera listę wszystkich graczy, którzy dołączyli, z użytymi nazwami i adresami IP. `savePlayerIPs` pomija adresy IP. Zobacz [Typy plików](./FileTypes/index.md).
 - Miejsca docelowe na Discordzie konfiguruje się w `PalWebhooks`. Obsługują czat, polecenia, zgony, dołączanie i opuszczanie serwera, przywołania, wydarzenia na platformach wiertniczych i wykryte oszustwa.
 
 ## Sygnał aktywności (heartbeat)

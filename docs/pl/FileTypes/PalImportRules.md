@@ -38,6 +38,8 @@ Reguły importu Palów określają, które pliki `PalTemplate.json` są dozwolon
 | `PalSouls` | obiekt | Maksymalne dozwolone wartości wzmocnień duszami Palów: `Health`, `Attack`, `Defense`, `CraftSpeed`. |
 | `IVs` | obiekt | Maksymalne dozwolone wartości indywidualne (IV): `Health`, `AttackMelee`, `AttackShot`, `Defense`. |
 
+Każdy limit wynosi najwyżej 255. Wyższa wartość liczy się jako 255, a PalDefender zapisuje ostrzeżenie w logu.
+
 ## Zasady przygotowania
 
 1. Zacznij od `Default.json`. Ustaw w nim reguły dla całego serwera.

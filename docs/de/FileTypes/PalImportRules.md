@@ -38,6 +38,8 @@ Pal-Importregeln steuern, welche `PalTemplate.json`-Dateien beim Import über Be
 | `PalSouls` | object | Maximal erlaubte Pal-Soul-Werte: `Health`, `Attack`, `Defense`, `CraftSpeed`. |
 | `IVs` | object | Maximal erlaubte IV-Werte: `Health`, `AttackMelee`, `AttackShot`, `Defense`. |
 
+Jedes Limit geht bis 255. Ein höherer Wert zählt als 255, und PalDefender schreibt eine Warnung ins Log.
+
 ## Anleitung
 
 1. Beginne mit `Default.json`. Nutze sie für serverweite Regeln.

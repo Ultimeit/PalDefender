@@ -39,7 +39,7 @@
 ## 작성 지침
 
 1. `<...>/Pal/Binaries/Win64/PalDefender/Pals/Templates/`에 사용자 정의 팰마다 JSON 파일을 하나씩 만드세요.
-2. `RaidRewardAnubis.json`처럼 중복되지 않는 파일 이름을 사용하세요. 대부분의 명령어에서 `RaidRewardAnubis` 또는 `RaidRewardAnubis.json`을 사용할 수 있습니다.
+2. `RaidRewardAnubis.json`처럼 중복되지 않는 파일 이름을 사용하세요. 대부분의 명령어에서 `RaidRewardAnubis` 또는 `RaidRewardAnubis.json`을 사용할 수 있습니다. 하위 폴더도 사용할 수 있습니다(예: `Bosses/RaidRewardAnubis`). `Templates` 폴더 밖을 가리키는 이름(`../`)은 거부됩니다.
 3. `PalID`는 반드시 포함하세요. 다른 항목은 선택 사항이며, 생략하면 PalDefender 또는 Palworld 기본값을 사용합니다.
 4. `Level`과 `PartnerSkillLevel`은 모두 `1` 이상으로 설정하세요.
 5. 장착할 공격 기술은 `ActiveSkills`에, 그 외 배운 기술은 `LearntSkills`에 넣으세요. PalDefender는 이제 초과한 장착 기술을 배운 기술 목록으로 옮기지 않습니다.

@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-A PalSummon file defines a fixed-location encounter launched with `/summon <filename>`. Store files in `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` and referenced PalTemplates in `Pals/Templates/`.
+A PalSummon file defines a fixed-location encounter launched with `/summon <filename>`. Store files in `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` and referenced PalTemplates in `Pals/Templates/`. Names that point outside these folders (`../`) are refused.
 
 !!! tip "ID lookup"
     Use [paldeck.cc/pals](https://paldeck.cc/pals) for `PalID`, [paldeck.cc/passives](https://paldeck.cc/passives) for passives, and [paldeck.cc/skills](https://paldeck.cc/skills) for skill IDs used by the referenced template.

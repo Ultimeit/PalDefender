@@ -5,6 +5,8 @@
 !!! note "生成された設定"
     PalDefender は、現在の設定セットをこのファイルに書き込みます。以下に記載されていないキーは、廃止済み、移行専用、または現在のリリースビルドでは利用できないものです。
 
+入力ミスなどで PalDefender が `Config.json` を読み込めない場合、現在の設定を保持し、ファイルを上書きしません。ファイルを修正してから `/reloadcfg` を使用してください。
+
 ## 一般と強制
 
 |キー |タイプ |デフォルト |説明 |
@@ -32,6 +34,7 @@
 | `logRCON` | bool | `false` | RCON コマンドをログに記録します。 |
 | `logPlayerUID` | bool | `false` |関連ログとアンチチート Webhook に PlayerUID が含まれます。 |
 | `logPlayerIP` | bool | `true` |関連ログとアンチチート Webhook に IP アドレスが含まれます。 |
+| `savePlayerIPs` | bool | `true` | プレイヤーが使用した IP アドレスを `Players.json` に保存します。`false` の場合、ファイルに IP アドレスは含まれません。 |
 | `logPlayerDeaths` | bool | `true` |プレイヤーの死亡と殺害を記録します。 |
 | `logPlayerLogins` | bool | `true` |プレーヤーの参加と退出を記録します。 |
 | `logPlayerBuildings` | bool | `true` |サポートされる構築、キャンセル、解体、および Palbox の移動アクティビティをログに記録します。 |

@@ -39,7 +39,7 @@
 ## 操作说明
 
 1. 在 `<...>/Pal/Binaries/Win64/PalDefender/Pals/Templates/` 中为每个自定义 Pal 创建一个 JSON 文件。
-2. 使用唯一文件名，例如 `RaidRewardAnubis.json`。命令通常可使用 `RaidRewardAnubis` 或 `RaidRewardAnubis.json`。
+2. 使用唯一文件名，例如 `RaidRewardAnubis.json`。命令通常可使用 `RaidRewardAnubis` 或 `RaidRewardAnubis.json`。子文件夹也可以使用，例如 `Bosses/RaidRewardAnubis`；指向 `Templates` 文件夹之外的名称（`../`）会被拒绝。
 3. 必须始终包含 `PalID`。其他字段都是可选的；缺失值会使用 PalDefender 或 Palworld 的默认值。
 4. `Level` 和 `PartnerSkillLevel` 都必须为 `1` 或更高。
 5. 已装备攻击技能放入 `ActiveSkills`，其他已学会技能放入 `LearntSkills`；额外的主动技能不会再被移动。

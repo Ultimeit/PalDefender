@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-Um arquivo PalSummon define um encontro de local fixo iniciado com `/summon <filename>`. Armazene arquivos em `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` e PalTemplates referenciados em `Pals/Templates/`.
+Um arquivo PalSummon define um encontro de local fixo iniciado com `/summon <filename>`. Armazene arquivos em `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/` e PalTemplates referenciados em `Pals/Templates/`. Nomes que apontam para fora dessas pastas (`../`) são recusados.
 
 !!! tip "Pesquisa de ID"
     Use [paldeck.cc/pals](https://paldeck.cc/pals) para `PalID`, [paldeck.cc/passives](https://paldeck.cc/passives) para passivos e [paldeck.cc/skills](https://paldeck.cc/skills) para IDs de habilidade usados pelo modelo referenciado.

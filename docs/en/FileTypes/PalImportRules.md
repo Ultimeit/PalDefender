@@ -38,6 +38,8 @@ Pal import rules control which `PalTemplate.json` files are allowed, blocked, or
 | `PalSouls` | object | Maximum allowed Pal soul values: `Health`, `Attack`, `Defense`, `CraftSpeed`. |
 | `IVs` | object | Maximum allowed IV values: `Health`, `AttackMelee`, `AttackShot`, `Defense`. |
 
+Each limit goes up to 255. A higher value counts as 255, and PalDefender logs a warning.
+
 ## Instruction set
 
 1. Start with `Default.json`. Use it for server-wide policy.

@@ -1,6 +1,6 @@
 # 📄 `PalSummon.json`
 
-PalSummon 파일은 `/summon <filename>`으로 시작하는 고정 위치 전투 이벤트를 정의합니다. 파일은 `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`에, 참조하는 PalTemplate은 `Pals/Templates/`에 저장하세요.
+PalSummon 파일은 `/summon <filename>`으로 시작하는 고정 위치 전투 이벤트를 정의합니다. 파일은 `<PalServer>/Pal/Binaries/Win64/PalDefender/Pals/Summons/`에, 참조하는 PalTemplate은 `Pals/Templates/`에 저장하세요. 이 폴더 밖을 가리키는 이름(`../`)은 거부됩니다.
 
 !!! tip "ID 조회"
     참조하는 템플릿의 `PalID`는 [paldeck.cc/pals](https://paldeck.cc/pals), 패시브는 [paldeck.cc/passives](https://paldeck.cc/passives), 기술 ID는 [paldeck.cc/skills](https://paldeck.cc/skills)에서 확인하세요.

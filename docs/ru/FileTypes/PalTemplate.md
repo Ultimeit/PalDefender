@@ -39,7 +39,7 @@
 ## Набор инструкций
 
 1. Создайте по одному файлу JSON для каждого пользовательского Pal в `<...>/Pal/Binaries/Win64/PalDefender/Pals/Templates/`.
-2. Используйте уникальное имя файла, например `RaidRewardAnubis.json`. Команды обычно могут использовать `RaidRewardAnubis` или `RaidRewardAnubis.json`.
+2. Используйте уникальное имя файла, например `RaidRewardAnubis.json`. Команды обычно могут использовать `RaidRewardAnubis` или `RaidRewardAnubis.json`. Подпапки работают, например `Bosses/RaidRewardAnubis`; имена, ведущие за пределы папки `Templates` (`../`), отклоняются.
 3. Всегда включайте `PalID`. Все остальное не является обязательным, но для отсутствующих значений используются значения по умолчанию PalDefender или Palworld.
 4. Оставьте `Level` на уровне `1` или выше и `PartnerSkillLevel` на уровне `1` или выше.
 5. Put использует атаки в `ActiveSkills` и другие известные атаки в `LearntSkills`. PalDefender больше не перемещает лишние активные записи в изученные навыки.
